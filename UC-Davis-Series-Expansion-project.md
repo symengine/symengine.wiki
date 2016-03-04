@@ -33,7 +33,7 @@ For the pull requests:
   * `UnivariateSeries::pow` has `pow_poly` from `UnivariateExprPolynomial` for polynomial multiplication <br />
   * Needed to add `add_uni_series`, `neg_uni_series`, `sub_uni_series`, and `mul_uni_series` (we took these out previously) <br />
 * Other changes are also in the comments of PR #810<br />
-* Some unfinished issues: `UnivariateExprPolynomial::get_basic` implementation, `UnivariateSeries::mul` does not do precision multiplication, `UnivariateSeries::integrate` has no been implemented. <br />
+* Some unfinished issues: `UnivariateExprPolynomial::get_basic` implementation, `UnivariateSeries::mul` does not do precision multiplication, `UnivariateSeries::integrate` has not been implemented. <br />
 
 ## Multivariate Series
 Currently, we have created a MultivariatePolynomial object that can represent multivariable polynomials with integer coefficients, and have written functions for addition, negation, subtraction, and multiplication.  This Monday and Tuesday, James and I intend to write functions for the Precedence and StrPrinter classes to allow StrPrinter visitors to handle MultivariatePolynomials and to provide functions for adding, multiplying, or subtracting a MultivariatePolynomial and a UnivariatePolynomial, or two UnivariatePolynomials in different variables.  
