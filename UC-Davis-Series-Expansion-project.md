@@ -6,6 +6,8 @@ This is the current progress on the series expansion module, based on Ralf's ide
 For the pull requests:
 * Univariate Series: [PR #810](https://github.com/symengine/symengine/pull/810)
 * Multivariate Series: [PR #819](https://github.com/symengine/symengine/pull/819)
+* Fix for UnivariatePolynomial::\__eq\__: [PR #847](https://github.com/symengine/symengine/pull/847)
+* PR to change UnivariatePolynomial to UnivariateIntPolynomial has been merge: [PR # 851](https://github.com/symengine/symengine/pull/851)
 
 ## Univariate Series
 * From the following, we were deciding which would be best: <br/>
@@ -22,6 +24,7 @@ For the pull requests:
   **Design, Problems, and Solutions** <br/>
   * Still does not handle `Expression` class coefficients because we use an RCP of `UnivariatePolynomial`, but based on Isuru’s suggestion we may need to create a new class that can use `std::map<short, Expression>` as our new `dict_`. <br/>
   * This has been solved by implementing the new class as `UnivariatePolynomial` and renaming the old `UnivariatePolynomial` to `UnivariateIntPolynomial` (since it only takes in integer coefficients). `UnivariatePolynomial` now has a `dict_` of `map_uint_Expr` (defined in `dict.h`).<br/>
+  * We have now changed `map_uint_Expr` to `map_int_Expr` to take in signed degreed polynomials (see PR). <br /> 
 * `UnivariatePolynomial`'s functions need to be refactored to use `Expression` instead of integers. Many of them required a simple replacement from `map_uint_mpz` to `map_uint_Expr`, and so on. However, some need to be modified to use `Expression`'s `Basic` value.<br/>
   **Design, Problems, and Solutions** <br/>
   * `from_dict()` needed refactoring from just handling integer coefficients to `Expression` coefficients. We decided to separate how it handled integers and symbolic coefficients. For integers, it would handle the dictionary like in `UnivariateIntPolynomial` (this was put in its own if-statement). For symbols, we used to `mul` method to get the result. <br />
@@ -34,6 +37,10 @@ For the pull requests:
   * Needed to add `add_uni_series`, `neg_uni_series`, `sub_uni_series`, and `mul_uni_series` (we took these out previously) <br />
 * Other changes are also in the comments of PR #810<br />
 * Some unfinished issues: `UnivariateExprPolynomial::get_basic` implementation, `UnivariateSeries::mul` does not do precision multiplication, `UnivariateSeries::integrate` has not been implemented. <br />
+  * `UnivariateExprPolynomial::get_basic` has been implemented in commit [9aeb2a7a216](https://github.com/chenchfort/symengine/commit/9aeb2a7a216af42121accb6d387aad0ec22792bf) <br />
+  * `UnivariateSeries::integrate` has been implemented in commit [fb36281f178](https://github.com/chenchfort/symengine/commit/fb36281f1786792f262e54cff6e9a738b0e62d01) <br />
+* Implementation of `diff` was difficult at first. We originally had `DiffImplementation::diff`. Thanks to Isuru we managed to correct this (see commit [4f196b9d9f](https://github.com/chenchfort/symengine/commit/4f196b9d9fbec0b78415b3c1f850c525099689ef)) <br />
+* Current issues: Constructor of `UnivariateSeries` is throwing a bad allocation error, which is unusual. However, it may be due to the function `convert_poly` which needs to be changed anyways.
 
 ## Multivariate Series
 Currently, we have created a MultivariatePolynomial object that can represent multivariable polynomials with integer coefficients, and have written functions for addition, negation, subtraction, and multiplication.  This Monday and Tuesday, James and I intend to write functions for the Precedence and StrPrinter classes to allow StrPrinter visitors to handle MultivariatePolynomials and to provide functions for adding, multiplying, or subtracting a MultivariatePolynomial and a UnivariatePolynomial, or two UnivariatePolynomials in different variables.  
