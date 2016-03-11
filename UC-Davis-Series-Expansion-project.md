@@ -7,7 +7,8 @@ For the pull requests:
 * Univariate Series: [PR #810](https://github.com/symengine/symengine/pull/810)
 * Multivariate Series: [PR #819](https://github.com/symengine/symengine/pull/819)
 * Fix for UnivariatePolynomial::\__eq\__: [PR #847](https://github.com/symengine/symengine/pull/847)
-* PR to change UnivariatePolynomial to UnivariateIntPolynomial has been merge: [PR # 851](https://github.com/symengine/symengine/pull/851)
+* PR to change UnivariatePolynomial to UnivariateIntPolynomial has been merge: [PR #851](https://github.com/symengine/symengine/pull/851)
+* UnivariatePolynomial and UnivariateExprPolynomial: [PR #857](https://github.com/symengine/symengine/pull/857)
 
 ## Univariate Series
 * From the following, we were deciding which would be best: <br/>
