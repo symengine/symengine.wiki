@@ -4,7 +4,7 @@ Install Prerequisites
 
 - CMake v2.8.5 or above
 - GMP 5.0 or above with C++ bindings
-- C++ compiler with C++0x/C++11 features
+- C++ compiler with C++11 features
 
 How to obtain these using package managers are given below
 
