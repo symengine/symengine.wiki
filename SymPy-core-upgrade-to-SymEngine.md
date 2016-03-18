@@ -2,7 +2,8 @@ One of the goals of SymEngine is to provide a backend for SymPy. This page descr
 
 ## Challenges
 
-* SymPy core is reasonably isolated, but sometimes it calls into the rest of sympy.
+* SymPy core is reasonably isolated, but sometimes it calls into Python or the rest of sympy.
+  See https://github.com/rwst/sympy-coredep/blob/master/outside.txt
 * SymPy core uses caching, which essentially makes it non-deterministic. 
 * The C++ SymEngine has a little bit different design, where the class hierarchy does not have many methods, and all symbolic algorithms are implemented as non-member functions, which allows to decouple and isolate the symbolic algorithms. The Python wrappers should then follow this design, and not necessarily be compatible with SymPy.
 
