@@ -10,6 +10,11 @@ git clone git@github.com:symengine/symengine.git
 git remote add origin git@github.com:symengine/symengine.git
 git remote add myfork git@github.com:user/symengine.git
 ```
+* Install clang-format  on your system
+
+Linux  : `sudo apt-get install clang-format-3.7`
+
+Mac OS : `brew install clang-format`
 
 ##Starting on a new feature/bug-fix (to be done for each PR)
 * Switch branch to master and get the latest master from symengine/symengine
@@ -26,15 +31,10 @@ git checkout -b myfeaturebranch
 ##Commiting code (to be done before EACH commit)
 * After making the necessary changes for you feature, make and test
 ```
-cmake . (with optional parameter)
+cmake . (with optional parameters)
 make
 ctest
 ```
-* Install clang-format  on your system
-
-Linux  : `sudo apt-get install clang-format-3.7`
-
-Mac OS : `brew install clang-format`
 
 * Run the code formatting script to stick to the code format of the repository
 ```
