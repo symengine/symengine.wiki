@@ -31,8 +31,11 @@ make
 ctest
 ```
 * Install clang-format  on your system
+
 Linux  : `sudo apt-get install clang-format-3.7`
+
 Mac OS : `brew install clang-format`
+
 * Run the code formatting script to stick to the code format of the repository
 ```
 ./bin/test_format_local.sh
