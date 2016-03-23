@@ -1,13 +1,14 @@
 ##Getting Started (to be done once)
+
+* Clone the repository
+```
+git clone git@github.com:symengine/symengine.git
+```
 * Fork `symengine/symengine` to `user/symengine`
 * Set your remotes
 ```
 git remote add origin git@github.com:symengine/symengine.git
 git remote add myfork git@github.com:user/symengine.git
-```
-* Clone the repository
-```
-git clone git@github.com:symengine/symengine.git
 ```
 
 ##Starting on a new feature/bug-fix (to be done for each PR)
