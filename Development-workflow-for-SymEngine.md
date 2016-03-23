@@ -48,4 +48,4 @@ git push myfork myfeaturebranch
 * If your build fails only due to styling issues, or a trivial mistake, do not add another commit. Instead amend the last commit. You need to send in a force push, if you've changed already existing commits.
 ```
 git push -f myfork myfeaturebranch
-``
+```
