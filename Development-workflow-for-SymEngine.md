@@ -5,7 +5,7 @@
 git remote add origin git@github.com:symengine/symengine.git
 git remote add myfork git@github.com:user/symengine.git
 ```
-*Clone the repository
+* Clone the repository
 ```
 git clone git@github.com:symengine/symengine.git
 ```
@@ -29,7 +29,7 @@ cmake . (with optional parameter)
 make
 ctest
 ```
-* Also run the code formatting script to stick to the code format of the repository
+* Run the code formatting script to stick to the code format of the repository
 ```
 ./bin/test_format_local.sh
 ```
@@ -41,3 +41,10 @@ ctest
 git push myfork myfeaturebranch
 ```
 * Goto symengine/symengine and create a PR from user/myfeaturebranch to symengine/master
+
+##New commits after sending in the PR
+* If you need to make changes to your PR, just commit the changes (while following the above rules) and just push it to the new branch at your own remote. The PR will be automatically updated.
+* If your build fails only due to styling issues, or a trivial mistake, do not add another commit. Instead amend the last commit. You need to send in a force push, if you've changed already existing commits.
+```
+git push -f myfork myfeaturebranch
+``
