@@ -7,6 +7,7 @@ Welcome to the SymEngine wiki!
 Beginner Contributor Guides
 
 * [Beginner Contributor Guide - Design of SymEngine](https://github.com/symengine/symengine/wiki/Beginner-Contributor-Guide-Design-of-SymEngine)
+* [Beginner Development Workflow](https://github.com/symengine/symengine/wiki/Development-workflow-for-SymEngine)
 * [Beginner Contributor Guide - C Wrappers](https://github.com/sympy/symengine/wiki/Beginner-Contributor-Guide---C-Wrappers)
 * [Beginner Contributor Guide - Ruby Extensions](https://github.com/sympy/symengine/wiki/Beginner-Contributor-Guide---Ruby-Extensions)
 
