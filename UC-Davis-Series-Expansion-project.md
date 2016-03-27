@@ -4,7 +4,7 @@ Inputs received from [Shivam Vats](https://github.com/shivamvats), [Ondřej Čer
 This is the current progress on the series expansion module, based on Ralf's ideas on [expression series expansion](https://github.com/symengine/symengine/wiki/expression-series-expansion). We are currently working on SymEngine implementation of `UPSeriesPiranha` with no additional dependencies (to modify series_generic.h to fit into series.h model). To do this, we decided to split into two teams to work on a univariate series implementation (Charles and Iris) and for a multivariate series implementation (Matthew and James). Because this is a senior design project, we also heavily document our plans, meetings and decisions [here](https://drive.google.com/open?id=0BwGTuKSjrBq-M3JoZmxKclJIUFU).
 
 For the pull requests:
-* Univariate Series: [PR #868](https://github.com/symengine/symengine/pull/868)
+* Univariate Series (current PR): [PR #868](https://github.com/symengine/symengine/pull/868)
 * Multivariate Series: [PR #819](https://github.com/symengine/symengine/pull/819)
 * Fix for UnivariatePolynomial::\__eq\__: [PR #847](https://github.com/symengine/symengine/pull/847)
 * PR to change UnivariatePolynomial to UnivariateIntPolynomial has been merge: [PR #851](https://github.com/symengine/symengine/pull/851)
@@ -45,6 +45,9 @@ For the pull requests:
 
 ### Move to a Pull Request
 * Due to our merged PR for the new `UnivariatePolynomial` and `UnivariateExprPolynomial` classes (which introduced a new stream of bugs that could not be easily resolved in our `univariateseries` branch), we decided to close our old PR ([#810](https://github.com/symengine/symengine/pull/810)) and create a new PR (#868).
+
+### Current status
+* Create tests for `UnivariateExprPolynomial` and `UnivariateSeries` to have complete code coverage.
 
 ## Multivariate Series
 
