@@ -1,14 +1,13 @@
 ##Getting Started (to be done once)
 
+* Fork `symengine/symengine` to `user/symengine`
 * Clone the repository
 ```
-git clone git@github.com:symengine/symengine.git
+git clone git@github.com:user/symengine.git
 ```
-* Fork `symengine/symengine` to `user/symengine`
-* Set your remotes
+* Set upstream remote
 ```
-git remote add origin git@github.com:symengine/symengine.git
-git remote add myfork git@github.com:user/symengine.git
+git remote add upstream git@github.com:symengine/symengine.git
 ```
 * Install clang-format  on your system
 
@@ -20,7 +19,7 @@ Mac OS : `brew install clang-format`
 * Switch branch to master and get the latest master from symengine/symengine
 ```
 git checkout master
-git pull origin master
+git pull upstream master
 ```
 * Create a new branch to add your feature/bug-fix
 ```
@@ -45,7 +44,7 @@ ctest
 ##After committing changes
 * Once all your code has been committed, you need to create a PR
 ```
-git push myfork myfeaturebranch
+git push origin myfeaturebranch
 ```
 * Goto symengine/symengine and create a PR from user/myfeaturebranch to symengine/master
 
@@ -53,5 +52,5 @@ git push myfork myfeaturebranch
 * If you need to make changes to your PR, just commit the changes (while following the above rules) and just push it to the new branch at your own remote. The PR will be automatically updated.
 * If your build fails only due to styling issues, or a trivial mistake, do not add another commit. Instead amend the last commit. You need to send in a force push, if you've changed already existing commits.
 ```
-git push -f myfork myfeaturebranch
+git push -f origin myfeaturebranch
 ```
