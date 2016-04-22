@@ -4,11 +4,13 @@ Inputs received from [Shivam Vats](https://github.com/shivamvats), [Ondřej Čer
 This is the current progress on the series expansion module, based on Ralf's ideas on [expression series expansion](https://github.com/symengine/symengine/wiki/expression-series-expansion). We are currently working to have a SymEngine implementation of `UPSeriesPiranha` with no additional dependencies (to modify series_generic.h to fit into series.h model). To do this, we decided to split into two teams to work on a univariate series implementation (Charles and Iris) and for a multivariate series implementation (Matthew and James). Because this is a senior design project, we also heavily document our plans, meetings and decisions [here](https://drive.google.com/open?id=0BwGTuKSjrBq-M3JoZmxKclJIUFU).
 
 For the pull requests:
-* Univariate Series (current PR): [PR #868](https://github.com/symengine/symengine/pull/868)
+* Univariate Series has been merged (thanks to everyone who contributed!): [PR #868](https://github.com/symengine/symengine/pull/868)
 * `MultivariateIntPolynomial`: [PR #891](https://github.com/symengine/symengine/pull/891)
+  * This has been moved in favor of PR #913
 * Fix for `UnivariatePolynomial::\__eq\__`: [PR #847](https://github.com/symengine/symengine/pull/847)
 * PR to change `UnivariatePolynomial` to `UnivariateIntPolynomial` has been merge: [PR #851](https://github.com/symengine/symengine/pull/851)
 * Implementation of `UnivariatePolynomial` and `UnivariateExprPolynomial` has been merged: [PR #857](https://github.com/symengine/symengine/pull/857)
+* Multivariate Polynomials: [PR #913](https://github.com/symengine/symengine/pull/913)
 
 ## Univariate Series
 * From the following, we were deciding which would be best: <br/>
@@ -54,12 +56,13 @@ For the pull requests:
 * **More Design, Problems, and Solutions**
   * Eliminated redundant constructors for `UnivariateSeries`. In the scenario where a `UnivariateSeries` needs to be created from a dictionary or a vector, calls from `from_dict()` and `from_vec()` will construct the series. It will also eliminate 0 coefficient terms, which are not canonical.
   * Deleted functions `add_uni_series`, `mul_uni_series`, `neg_uni_series`, `sub_uni_series` and `operator==`. These operations can be done with `Basic`'s `add`, `mul`, because `UnivariateSeries` is derived from `Basic`.
-  * Moved tests from `UPSeriesPiranha` for series expansion into `test_series_generic` then adjust them accordingly.
+  * Moved tests from `UPSeriesPiranha` for series expansion into `test_series_generic` then adjust them accordingly. <br />
+* Thanks to [Akash Trehan](https://github.com/CodeMaxx), who addressed some [bugs](https://github.com/symengine/symengine/pull/873) and issues with `UnivariatePolynomial`, including adding support for [negative exponentials in polynomials](https://github.com/symengine/symengine/pull/897) and fixing some [`is_canonical` issues](https://github.com/symengine/symengine/pull/895)
+* Finally, a big thanks to Ondřej and Isuru, `UnivariateSeries` is finally merged!
 
-### Current status
-* Create tests for `UnivariateExprPolynomial` and `UnivariateSeries` to have complete code coverage.
-* Implement `UnivariateSeries::subs()`
-* Working with PRs from [Akash Trehan](https://github.com/CodeMaxx) that is solving some issues with `UnivariatePolynomial`
+###Faster, Optimized Univariate Series
+This is where we are currently at.
+* Create tests for `UnivariateExprPolynomial` and `UnivariateSeries` to have more code coverage.
 * Add performance benchmarks to compare before/after series expansion. We will upload them either here or on a separate wiki page once this is started.
 
 ## Multivariate Series
