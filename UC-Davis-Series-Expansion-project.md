@@ -61,7 +61,7 @@ For the pull requests:
 * Finally, a big thanks to Ondřej and Isuru, `UnivariateSeries` is finally merged!
 
 ###Faster, Optimized Univariate Series
-This is where we are currently at.
+This is where we are currently at. All benchmark times are on [this page](https://github.com/symengine/symengine/wiki/Series-expansion-benchmarks)
 * Create tests for `UnivariateExprPolynomial` and `UnivariateSeries` to have more code coverage.
 * Add performance benchmarks to compare before/after series expansion. We will upload them either here or on a separate wiki page once this is started.
 
