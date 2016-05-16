@@ -6,9 +6,11 @@ auto arg = add(x, pow(x, integer(2)));
 auto ex = mul(sin(arg), cos(arg));
 ```
 
-Performance of `UPSeriesPiranha` is currently 33802 ms and `URatPSeriesFlint` is 3962 ms. With the initial implementation, the performance of `UnivariateSeries` is 61686 ms, which is much too large.
+Performance of `UPSeriesPiranha` is currently 33802 ms and `URatPSeriesFlint` is 3962 ms. 
 
-As of May 16 ([#940](https://github.com/symengine/symengine/pull/940) merged), with `precision = 1000` and the same polynomial as the above, the `series` function for `UnivariateSeries` runs for 54555ms.
+With the initial implementation, the performance of `UnivariateSeries` is 61686 ms, which is much too large.
+
+As of May 16 ([#940](https://github.com/symengine/symengine/pull/940) merged), with `precision = 1000` and the same polynomial as the above, the `series` function for `UnivariateSeries` runs for 54555 ms.
 
 ##UnivariateExprPolynomial and UnivariatePolynomial Operation Performance
 Thanks to a suggestion from Isuru, `UnivariateExprPolynomial` holds the dictionary, and `UnivariatePolynomial` holds a `UnivariateExprPolynomial`. This way all arithmetic operations are done in `UnivariateExprPolynomial` and some operations can be mutable. The benchmarks we used is: <br/>
