@@ -11,6 +11,9 @@ For the pull requests:
 * PR to change `UnivariatePolynomial` to `UnivariateIntPolynomial` has been merge: [PR #851](https://github.com/symengine/symengine/pull/851)
 * Implementation of `UnivariatePolynomial` and `UnivariateExprPolynomial` has been merged: [PR #857](https://github.com/symengine/symengine/pull/857)
 * Multivariate Polynomials: [PR #913](https://github.com/symengine/symengine/pull/913)
+  * Also see [PR #924](https://github.com/symengine/symengine/pull/924) and [PR #925](https://github.com/symengine/symengine/pull/925)
+* Fast Series Expansion (attempt at faster polynomial multiplication with algorithms such as Fast Fourier Transform): [PR #931](https://github.com/symengine/symengine/pull/931)
+* Structure change of `UnivariateExprPolynomial` and `UnivariatePolynomial` (has been merged): [PR #940](https://github.com/symengine/symengine/pull/940)
 
 ## Univariate Series
 * From the following, we were deciding which would be best: <br/>
