@@ -11,10 +11,6 @@ Performance of `UPSeriesPiranha` is currently 33802 ms and `URatPSeriesFlint` is
 ##UnivariateExprPolynomial and UnivariatePolynomial
 Thanks to a suggestion from Isuru, `UnivariateExprPolynomial` holds the dictionary, and `UnivariatePolynomial` holds a `UnivariateExprPolynomial`. This way all arithmetic operations are done in `UnivariateExprPolynomial` and some operations can be mutable. The benchmarks we used is: <br/>
 ```
-// Original UnivariateExprPolynomial
-
-
-// Modified UnivariateExprPolynomial
 RCP<const Symbol> x = symbol("x");
 map_int_Expr p, q;
 int N = 100000;
@@ -33,16 +29,19 @@ map_int_Expr e({{0, Expression(7)}});
 Expression coeff(7);
 ```
 
+###Results
+The change in `UnivariateExprPolynomial` and `UnivariatePolynomial` increased the performance of all the operations with the exception of multiplication. This because the multiplication between 2 polynomials containing more than 1 term, which is done with a naive implementation.
+
 | Operation | Original times | Modified times |
 | ------------- |-------------| -----|
-| `ep + ep` | 193ms | 180ms |
-| `ep += ep`| 192ms | 86ms |
-| `ep - ep` |  260ms    | 276ms  |
-| `ep -= ep`|    259ms   |  186ms   |
-| `-ep` | 224ms | 181ms |
-| `epq * epq` |   1418ms    |   1979ms  |
-| `epq *= epq` | 1441ms | 1943ms|
-| `ep * e`|    234ms   |  227ms  |
-| `ep *= e`|   236ms    |  57ms   |
-| `ep / coeff`|    298ms   |   239ms  |
-| `ep /= coeff`|   298ms    |  271ms   |
+| `ep + ep` | 193ms | 124ms |
+| `ep += ep`| 192ms | 149ms |
+| `ep - ep` |  260ms    | 231ms  |
+| `ep -= ep`|    259ms   |  248ms   |
+| `-ep` | 224ms | 106ms |
+| `epq * epq` |   1418ms    |   2040ms  |
+| `epq *= epq` | 1441ms | 2008ms|
+| `ep * e`|    234ms   |  77ms  |
+| `ep *= e`|   236ms    |  62ms   |
+| `ep / coeff`|    298ms   |   146ms  |
+| `ep /= coeff`|   298ms    |  126ms   |
