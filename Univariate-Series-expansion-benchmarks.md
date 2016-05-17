@@ -40,14 +40,14 @@ The change in `UnivariateExprPolynomial` and `UnivariatePolynomial` increased th
 
 | Operation | Original times | Modified times |
 | ------------- |-------------| -----|
-| `ep + ep` | 193ms | 124ms |
-| `ep += ep`| 192ms | 149ms |
-| `ep - ep` |  260ms    | 231ms  |
-| `ep -= ep`|    259ms   |  248ms   |
-| `-ep` | 224ms | 106ms |
-| `epq * epq` |   1418ms    |   2040ms  |
-| `epq *= epq` | 1441ms | 2008ms|
-| `ep * e`|    234ms   |  77ms  |
-| `ep *= e`|   236ms    |  62ms   |
-| `ep / coeff`|    298ms   |   146ms  |
-| `ep /= coeff`|   298ms    |  126ms   |
+| `ep + ep`    | 241ms  | 155ms |
+| `ep += ep`   | 232ms  | 126ms |
+| `ep - ep`    | 311ms  | 257ms  |
+| `ep -= ep`   | 313ms  | 247ms   |
+| `-ep`        | 238ms  | 114ms |
+| `epq * epq`  | 2185ms | 2117ms  |
+| `epq *= epq` | 2192ms | 2188ms|
+| `ep * e`     | 303ms  | 84ms  |
+| `ep *= e`    | 313ms  | 66ms   |
+| `ep / coeff` | 318ms  | 150ms  |
+| `ep /= coeff`| 314ms  | 133ms   |
