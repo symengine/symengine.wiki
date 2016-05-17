@@ -31,7 +31,7 @@ for (int j = 0; j < N2; ++j) {
 }
 
 UnivariateExprPolynomial ep(p), epq(q);
-map_int_Expr e({{0, Expression(7)}});
+UnivariateExprPolynomial e({{0, Expression(7)}});
 Expression coeff(7);
 ```
 
