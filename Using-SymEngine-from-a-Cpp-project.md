@@ -33,5 +33,5 @@ You can get the include flags and link flags needed for SymEngine using the comm
 compile_flags=`cmake --find-package -DNAME=SymEngine -DCOMPILER_ID=GNU -DLANGUAGE=CXX -DMODE=COMPILE`
 link_flags=`cmake --find-package -DNAME=SymEngine -DCOMPILER_ID=GNU -DLANGUAGE=CXX -DMODE=LINK`
 
-g++ $compile_flags main.cpp $link_flags
+g++ $compile_flags main.cpp $link_flags -std=c++11
 ```
