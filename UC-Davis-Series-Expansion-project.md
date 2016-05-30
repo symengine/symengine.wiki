@@ -3,7 +3,11 @@ Inputs received from [Shivam Vats](https://github.com/shivamvats), [Ondřej Čer
 
 This is the current progress on the series expansion module, based on Ralf's ideas on [expression series expansion](https://github.com/symengine/symengine/wiki/expression-series-expansion). We are currently working to have a SymEngine implementation of `UPSeriesPiranha` with no additional dependencies (to modify series_generic.h to fit into series.h model). To do this, we decided to split into two teams to work on a univariate series implementation (Charles and Iris) and for a multivariate series implementation (Matthew and James). Because this is a senior design project, we also heavily document our plans, meetings and decisions [here](https://drive.google.com/open?id=0BwGTuKSjrBq-M3JoZmxKclJIUFU).
 
-As part of our cource, we also have a wiki page for documenting what each class does, look at [Functionalities of Univariable/Multivariable Polynomials & Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-classes)
+We also have performance benchmarks for both [univariate](https://github.com/symengine/symengine/wiki/Univariate-Series-expansion-benchmarks) and [multivariate](https://github.com/symengine/symengine/wiki/UC-Davis-Series-Expansion-Project-Multivariable-Polynomial-Benchmarks) operations. See the corresponding pages.
+
+As part of our course, we also have a wiki page for documenting the functionalities of these classes, look at [Functionalities of Univariable & Multivariable Polynomials and Series](Functionalities of Univariable & Multivariable Polynomials and Series)
+
+As of May 2016, the names of the univariable polynomial classes has been modified in the PR [here](https://github.com/symengine/symengine/pull/960)
 
 List of pull requests:
 * Univariate Series has been merged (thanks to everyone who contributed!): [PR #868](https://github.com/symengine/symengine/pull/868)
@@ -14,8 +18,12 @@ List of pull requests:
 * Implementation of `UnivariatePolynomial` and `UnivariateExprPolynomial` has been merged: [PR #857](https://github.com/symengine/symengine/pull/857)
 * Multivariate Polynomials: [PR #913](https://github.com/symengine/symengine/pull/913)
   * Also see [PR #924](https://github.com/symengine/symengine/pull/924) and [PR #925](https://github.com/symengine/symengine/pull/925)
+  * Final PR with all functionalities of Multivariate Polynomials (has been merged, finally!): [PR #950](https://github.com/symengine/symengine/pull/950)
 * Fast Series Expansion (attempt at faster polynomial multiplication with algorithms such as Fast Fourier Transform): [PR #931](https://github.com/symengine/symengine/pull/931)
+  * Closed
 * Structure change of `UnivariateExprPolynomial` and `UnivariatePolynomial` (has been merged): [PR #940](https://github.com/symengine/symengine/pull/940)
+* Multivariate Polynomial Mutable Architecture change: [PR #967](https://github.com/symengine/symengine/pull/967)
+* Multivariate Series:
 
 ## Univariate Series
 * From the following, we were deciding which would be best: <br/>
@@ -66,7 +74,7 @@ List of pull requests:
 * Finally, a big thanks to Ondřej and Isuru, `UnivariateSeries` is finally merged!
 
 ###Faster, Optimized Univariate Series
-This is where we are currently at. All benchmark times are on [this page](https://github.com/symengine/symengine/wiki/Series-expansion-benchmarks)
+All benchmark times are on [this page](https://github.com/symengine/symengine/wiki/Univariate-Series-expansion-benchmarks)
 * Create tests for `UnivariateExprPolynomial` and `UnivariateSeries` to have more code coverage.
 * Add performance benchmarks to compare before/after series expansion. We will upload them either here or on a separate wiki page once this is started.
 
