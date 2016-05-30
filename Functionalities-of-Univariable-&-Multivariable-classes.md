@@ -1,10 +1,10 @@
 As of May 30, 2016 this contains accurate documentation on the functionalities of the univariate and multivariate polynomials/series classes.
 
 **Navigation** <br/>
-[Univariate Polynomial]() <br/>
-[Univariate Series]() <br/>
-[Multivariate Polynomial]() <br/>
-[Multivariate Series]() <br/>
+[Univariate Polynomial](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-classes#univariate-polynomial) <br/>
+[Univariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-classes#univariate-series) <br/>
+[Multivariate Polynomial](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-classes#multivariate-polynomial) <br/>
+[Multivariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-classes#multivariate-series) <br/>
 
 ## Univariate Polynomial
 A UExprPoly object holds: 
