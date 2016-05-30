@@ -1,4 +1,4 @@
-As of May 30, 2016 this contains accurate documentation on the functionalities of the univariate and multivariate polynomials/series classes.
+As of May 30, 2016 this contains accurate documentation on the functionalities of the univariate and multivariate polynomials/series classes. 
 
 **Navigation** <br/>
 [Univariate Polynomial](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-classes#univariate-polynomial) <br/>
@@ -7,7 +7,7 @@ As of May 30, 2016 this contains accurate documentation on the functionalities o
 [Multivariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-classes#multivariate-series) <br/>
 
 ## Univariate Polynomial
-A UExprPoly object holds: 
+`UExprPoly` is a sparse polynomial representation class. A `UExprPoly` object holds: 
 * A variable (`symbol(std::string)`)
 * A dictionary (`UExprDict(std::map)`)
 * The degree (`int`)
@@ -351,7 +351,7 @@ Output:
 ````
 
 ## Univariate Series
-A `UnivariateSeries` object holds: 
+The `UnivariateSeries` class is a series expansion module that can perform the Taylor Series expansion of a univariable polynomial. A `UnivariateSeries` object holds: 
 * A variable (`std::string`)
 * A dictionary (`UExprDict(std::map)`)
 * The degree (`long`)
