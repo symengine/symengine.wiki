@@ -14,8 +14,8 @@ With the initial implementation, the performance of `UnivariateSeries` is 61686 
 
 As of May 16 ([#940](https://github.com/symengine/symengine/pull/940) merged) the `series` function for `UnivariateSeries` runs for 54555 ms.
 
-##UnivariateExprPolynomial and UnivariatePolynomial Operation Performance
-Thanks to a suggestion from Isuru, `UnivariateExprPolynomial` holds the dictionary, and `UnivariatePolynomial` holds a `UnivariateExprPolynomial`. This way all arithmetic operations are done in `UnivariateExprPolynomial` and some operations can be mutable. The benchmarks we used is: <br/>
+##UExprDict and UExprPoly Operation Performance
+Thanks to a suggestion from Isuru, `UExprDict` holds the dictionary, and `UExprPoly` holds a `UExprDict`. This way all arithmetic operations are done in `UExprDict` and some operations can be mutable. The benchmarks we used is: <br/>
 ```
 RCP<const Symbol> x = symbol("x");
 map_int_Expr p, q;
@@ -30,13 +30,13 @@ for (int j = 0; j < N2; ++j) {
     q[j] = coef;
 }
 
-UnivariateExprPolynomial ep(p), epq(q);
-UnivariateExprPolynomial e({{0, Expression(7)}});
+UExprDict ep(p), epq(q);
+UExprDict e({{0, Expression(7)}});
 Expression coeff(7);
 ```
 
 ###Results
-The change in `UnivariateExprPolynomial` and `UnivariatePolynomial` increased the performance of all the operations with the exception of multiplication. This because the multiplication between 2 polynomials containing more than 1 term, which is done with a naive implementation.
+The change in `UExprDict` and `UExprPoly` increased the performance of all the operations with the exception of multiplication. This because the multiplication between 2 polynomials containing more than 1 term, which is done with a naive implementation.
 
 | Operation | Original times | Modified times |
 | ------------- |-------------| -----|
