@@ -519,8 +519,8 @@ RCP<const MultivariatePolynomial> p1 = MultivariatePolynomial::create({x,y,z},{{
 RCP<const MultivariateIntPolynomial> p2 = MultivariateIntPolynomial::create({x,y,z},{{{0,0,0},1_z}, 
     {{0,0,1},2_z}, {{0,1,0},3_z},{{1,0,0},4_z},{{2,0,2},5_z}});
 
-std::map<RCP<const Basic>, integer_class, RCPBasicKeyLess> m1 = {{x,Expression(1)},{y,Expression(2)},{z,Expression(3)}};
-std::map<RCP<const Basic>, integer_class, RCPBasicKeyLess> m2 = {{x,1_z},{y,2_z},{z,3_z}};
+std::map<RCP<const Basic>, integer_class, RCP<BasicKeyLess> m1 = {{x,Expression(1)},{y,Expression(2)},{z,Expression(3)}};
+std::map<RCP<const Basic>, integer_class, RCP<BasicKeyLess> m2 = {{x,1_z},{y,2_z},{z,3_z}};
 
 Expression n1 = p1->eval(m1);
 integer_class n2 = p2->eval(m2);
@@ -558,20 +558,20 @@ The following overloaded operators are provided for `MultivariatePolynomialExpr`
 ````
 MultivariatePolynomialExpr& operator=( const MultivariatePolynomialExpr& );
 MultivariatePolynomialExpr& operator=( const Expression& );
-friend MultivariatePolynomialExpr operator+( const MultivariatePolynomialExpr&,const MultivariatePolynomialExpr& );
+friend MultivariatePolynomialExpr operator+( const MultivariatePolynomialExpr&, const MultivariatePolynomialExpr& );
 friend MultivariatePolynomialExpr operator+( const MultivariatePolynomialExpr&, const Expression& );
-friend MultivariatePolynomialExpr operator+( const Expression&,const MultivariatePolynomialExpr& );
+friend MultivariatePolynomialExpr operator+( const Expression&, const MultivariatePolynomialExpr& );
 MultivariatePolynomialExpr& operator+=( const MultivariatePolynomialExpr& );
 MultivariatePolynomialExpr& operator+=( const Expression& );
-friend MultivariatePolynomialExpr operator-( const MultivariatePolynomialExpr&,const MultivariatePolynomialExpr&  );
+friend MultivariatePolynomialExpr operator-( const MultivariatePolynomialExpr&, const MultivariatePolynomialExpr&  );
 friend MultivariatePolynomialExpr operator-( const MultivariatePolynomialExpr&, const Expression& );
-friend MultivariatePolynomialExpr operator-( const Expression&,const MultivariatePolynomialExpr& );
+friend MultivariatePolynomialExpr operator-( const Expression&, const MultivariatePolynomialExpr& );
 MultivariateExprPolynomial& operator-=( const MultivariatePolynomialExpr& );
 MultivariatePolynomialExpr& operator-=( const Expression& );
 MultivariateExprPolynomial operator-( ) const;
-friend MultivariatePolynomialExpr operator*( const MultivariatePolynomialExpr&,const MultivariatePolynomialExpr& );
+friend MultivariatePolynomialExpr operator*( const MultivariatePolynomialExpr&, const MultivariatePolynomialExpr& );
 friend MultivariatePolynomialExpr operator*( const MultivariatePolynomialExpr&, const Expression& );
-friend MultivariatePolynomialExpr operator*( const Expression&,const MultivariatePolynomialExpr& );
+friend MultivariatePolynomialExpr operator*( const Expression&, const MultivariatePolynomialExpr& );
 MultivariateExprPolynomial& operator*= (const MultivariatePolynomialExpr& );
 MultivariatePolynomialExpr& operator*=( const Expression& );
 friend MultivariatePolynomialExpr operator/( const MultivariatePolynomialExpr&, const Expression& )/
@@ -583,3 +583,68 @@ bool operator!=( const Expression& );
 ````
 
 ## Multivariate Series
+To access the multivariable series module, write `#include <symengine/series_generic_multivariate.h>` at the top of your file.
+
+The `MultivariateSeries` object and the `mult_series` functions all exist in the namespace `SymEngine`.  
+
+Two `MultivariateSeries` constructors are provided.  The first is the same constructor provided for all `SeriesBase` objects:
+
+````
+MultivariateExprPolynomial p1(MultivariatePolynomial::from_dict({x},{{{0},Expression(0)},{{1},Expression(1)},{{2},Expression(3)}}));
+RCP<const MultivariateSeries> s = make_rcp<const MultivariateSeries>(p,”x”,10);
+````
+
+If the polynomial passed to this constructor has more than one generator, or the generator of the polynomial does not match the second argument, `SYMENGINE_ASSERT` will fail in debug mode.
+
+The second constructor takes a `map_sym_uint` (`std::map<RCP<const Symbol>, unsigned int, RCPSymbolCompare>`) in addition to the parameters demanded by the first constructor.  the `map_sym_uint` defines the precision of the series.
+
+````
+MultivariateExprPolynomial p1(MultivariatePolynomial::from_dict({x,y},{{{0},Expression(0)},{{1},Expression(1)},{{2},Expression(3)}}));
+map_sym_uint m = {{x,10},{y,10},{z,240}}
+RCP<const MultivariateSeries> s = make_rcp<const MultivariateSeries>(p,”x”,10, m);
+````
+
+If the image of a generator in the `map_sym_uint` is not greater than the degree of that generator in the polynomial, or if a generator of the polynomial is not represented in the `map_sym_uint`, `SYMENGINE_ASSERT` will fail in debug mode.
+
+For both constructors, if the polynomial is non-constant and does not have the generator `symbol(var)`, `SYMENGINE_ASSERT` will fail in debug mode.
+
+A MultivariateSeries can also be created by the `create` or `multivariate_series` functions, both of which call the first constructor.
+
+````
+MultivariateExprPolynomial p1(MultivariatePolynomial::from_dict({x},{{{0},Expression(0)},{{1},Expression(1)},{{2},Expression(3)}}));
+RCP<const MultivariateSeries> s = MultivariateSeries::create(x,10,p1);
+s = multivariate_series(x,10,p1) ;
+````
+
+`get_coeff` will return the coefficient of the series associated with a particular degree term.  For this function, we treat the series as if it were solely in terms of the generator corresponding to the variable `var`, so that if the series `s` represents `x**2 y + x**2 + x + y + O(|x|**3 + |y|**3)` with `var` equal to `“x”`, `s->get_coeff(2)` should equal `y + 1`.  
+
+````
+MultivariateExprPolynomial p1(MultivariatePolynomial::from_dict({x,y},{{{0,0},Expression(0)},{{2,0},Expression(1)},{{0,2},Expression(3)}}));
+map_sym_uint m = {{x,10},{y,10},{z,240}}
+RCP<const MultivariateSeries> s = make_rcp<const MultivariateSeries>(p,”x”,10, m);
+RCP<const Basic> p = s->get_coeff(9);
+````
+
+Series expansion WRT a single variable can be done in the same manner as any other `SeriesBase` object.  
+
+````
+RCP<const Basic> f = sin(x);
+RCP<const MultivariateSeries> s = MultivariateSeries::series(f,”x”,10);
+````
+
+There are a couple of methods for performing series expansion WRT to multiple variables.  The first, `mult_series1`, is a reference implementation which calculates the expansion through repeated differentiation.
+
+````
+RCP<const Basic> f = sin(add(x,y));
+RCP<const MultivariateSeries> s = mult_series1(f,{{x,5},{y,5}});
+````
+
+The first argument is a `RCP<const Basic>` representing the function to be expanded; the second determines the precision in each variable to which the function will be expanded.
+
+The `mult_series` is a template which calculates the expansion by calculating the series expansion for each variable in turn.  The template parameter `Series` determines the series object used in this expansion; it can take any `SeriesBase` type object.  Regardless of the value of `Series`, `mult_series` will always return a MultivariableSeries.  The arguments are the same as for `mult_series1`.
+
+````
+RCP<const Basic> f = sin(add(x,y));
+RCP<const MultivariateSeries> s = mult_series<MultivariateSeries>(f,{{x,5},{y,5}});
+RCP<const MultivariateSeries> s = mult_series<UnivariateSeries>(f,{{x,5},{y,5}});
+````
