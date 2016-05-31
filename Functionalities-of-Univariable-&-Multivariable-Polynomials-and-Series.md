@@ -2,7 +2,13 @@ As of May 30, 2016 this contains accurate documentation on the functionalities o
 
 **Navigation** 
 * [Univariate Polynomial](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#univariate-polynomial)
-* [Univariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#univariate-series) 
+  * [compare](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#int-compare-const-basic-o--const)
+  * [eval]()
+  *
+* [Univariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#univariate-series)
+  * [get_coef]()
+  * [series]()
+  * [univariate_series]()
 * [Multivariate Polynomial](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#multivariate-polynomial)
 * [Multivariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#multivariate-series)
 
