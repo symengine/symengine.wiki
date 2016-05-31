@@ -1,10 +1,10 @@
 As of May 30, 2016 this contains accurate documentation on the functionalities of the univariate and multivariate polynomials/series classes. 
 
 **Navigation** 
-[Univariate Polynomial](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-classes#univariate-polynomial) <br/>
-[Univariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-classes#univariate-series) <br/>
-[Multivariate Polynomial](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-* Multivariable-classes#multivariate-polynomial)<br/>
-[Multivariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-classes#multivariate-series)<br/>
+* [Univariate Polynomial](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#univariate-polynomial)
+* [Univariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#univariate-series) 
+* [Multivariate Polynomial](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#multivariate-polynomial)
+* [Multivariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#multivariate-series)
 
 ## Univariate Polynomial
 `UExprPoly` is a sparse polynomial representation class. A `UExprPoly` object holds: 
