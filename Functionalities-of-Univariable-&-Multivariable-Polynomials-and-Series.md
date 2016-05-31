@@ -4,11 +4,12 @@ As of May 30, 2016 this contains accurate documentation on the functionalities o
 * [Univariate Polynomial](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#univariate-polynomial)
   * [compare](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#int-compare-const-basic-o--const)
   * [eval]()
-  *
+  * [univariate_polynomial with UPolyDict]()
+  * [univariate_polynomial with map_int_Expr]()
 * [Univariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#univariate-series)
-  * [get_coef]()
-  * [series]()
-  * [univariate_series]()
+  * [get_coef](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#rcpconst-basic-get_coeff-int-deg--const)
+  * [series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#rcpconst-univariateseries-series-const-rcpconst-basic-t-const-stdstring-x-unsigned-int-prec-)
+  * [univariate_series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#rcpconst-univariateseries-univariate_series-rcpconst-symbol-i-unsigned-int-prec-const-uexprdict-s-)
 * [Multivariate Polynomial](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#multivariate-polynomial)
 * [Multivariate Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series#multivariate-series)
 
