@@ -632,7 +632,7 @@ For both constructors, if the polynomial is non-constant and does not have the g
 A MultivariateSeries can also be created by the `create` or `multivariate_series` functions, both of which call the first constructor.
 
 ````
-MultivariateExprPolynomial p1(MultivariatePolynomial::from_dict({x},{{{0},Expression(0)},{{1},Expression(1)},{{2},Expression(3)}}));
+MultivariatePolynomialExpr p1 = MultivariatePolynomialExpr::create({x},{{{0},Expression(0)},{{1},Expression(1)},{{2},Expression(3)}});
 RCP<const MultivariateSeries> s = MultivariateSeries::create(x,10,p1);
 s = multivariate_series(x,10,p1) ;
 ````
