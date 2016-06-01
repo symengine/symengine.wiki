@@ -495,16 +495,16 @@ MultivariatePolynomialExpr p2 = MultivariatePolynomialExpr::create({w,x,y},{{{0,
 RCP<const UExprPoly> p3 = uexpr_poly(x, UExprDict({{1,Expression(1)},{2,Expression(2)},{3,Expression(2)}}));
 RCP<const UExprPoly> p4 = uexpr_poly(y, UExprDict({{1,Expression(1)},{2,Expression(2)},{3,Expression(2)}}));
 
-MultivariatePolynomialExpr q1 = add_mult_poly(*p1,*p2);
-q1 = add_mult_poly(*p1,*p3);
+MultivariatePolynomialExpr q1 = add_mult_poly(p1,p2);
+q1 = add_mult_poly(p1,*p3);
 q1 = add_mult_poly(*p3,*p4);
 
-q1 = mul_mult_poly(*p1,*p2);
-q1 = mul_mult_poly(*p1,*p3);
+q1 = mul_mult_poly(p1,p2);
+q1 = mul_mult_poly(p1,*p3);
 q1 = mul_mult_poly(*p3,*p4);
 
-q1 = sub_mult_poly(*p1,*p2);
-q1 = sub_mult_poly(*p1,*p3);
+q1 = sub_mult_poly(p1,p2);
+q1 = sub_mult_poly(p1,*p3);
 q1 = sub_mult_poly(*p3,*p4);
 ````
 
@@ -516,9 +516,9 @@ MultivariatePolynomialExpr p1 = MultivariatePolynomialExpr::create({x,y,z},{{{0,
 MultivariatePolynomialExpr p2 = MultivariatePolynomialExpr::create({w,x,y},{{{0,0,0},Expression(6)}, 
     {{0,0,1},Expression(7)}, {{0,1,0},Expression(8)},{{1,0,0},Expression(9)},{{2,0,2},Expression(10)}});
 
-MultivariatePolynomialExpr q1 = p1.add(*p2); 
-q1 = p1.sub(*p2); 
-q1 = p1.mul(*p2); 
+MultivariatePolynomialExpr q1 = p1.add(p2); 
+q1 = p1.sub(p2); 
+q1 = p1.mul(p2); 
 q1 = p1.neg(); 
 
 MultivariateIntPolynomialExpr p3 = MultivariateIntPolynomialExpr::create({x,y,z},{{{0,0,0},1_z}, 
@@ -526,9 +526,9 @@ MultivariateIntPolynomialExpr p3 = MultivariateIntPolynomialExpr::create({x,y,z}
 MultivariateIntPolynomialExpr p4 = MultivariatePolynomialExpr::create({w,x,y},{{{0,0,0},6_z}, {{0,0,1},7_z}, 
     {{0,1,0},8_z},{{1,0,0},9_z},{{2,0,2},10_z}});
 
-MultivariateIntPolynomialExpr q2 = p3.add(*p4); 
-q2 = p3.sub(*p4); 
-q2 = p3.mul(*p4); 
+MultivariateIntPolynomialExpr q2 = p3.add(p4); 
+q2 = p3.sub(p4); 
+q2 = p3.mul(p4); 
 q2 = p3.neg(); 
 ````
 
@@ -540,7 +540,7 @@ MultivariatePolynomialExpr p1 = MultivariatePolynomialExpr::create({x,y,z},{{{0,
 MultivariateIntPolynomialExpr p2 = MultivariateIntPolynomialExpr::create({x,y,z},{{{0,0,0},1_z}, 
     {{0,0,1},2_z}, {{0,1,0},3_z},{{1,0,0},4_z},{{2,0,2},5_z}});
 
-std::map<RCP<const Basic>, integer_class, RCPBasicKeyLess> m1 = {{x,Expression(1)},{y,Expression(2)},{z,Expression(3)}};
+std::map<RCP<const Basic>, Expression, RCPBasicKeyLess> m1 = {{x,Expression(1)},{y,Expression(2)},{z,Expression(3)}};
 std::map<RCP<const Basic>, integer_class, RCPBasicKeyLess> m2 = {{x,1_z},{y,2_z},{z,3_z}};
 
 Expression n1 = p1->eval(m1);
