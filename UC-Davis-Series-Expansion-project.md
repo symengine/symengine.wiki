@@ -16,14 +16,20 @@ List of pull requests:
 * Fix for `UnivariatePolynomial::\__eq\__`: [PR #847](https://github.com/symengine/symengine/pull/847)
 * PR to change `UnivariatePolynomial` to `UnivariateIntPolynomial` has been merge: [PR #851](https://github.com/symengine/symengine/pull/851)
 * Implementation of `UnivariatePolynomial` and `UnivariateExprPolynomial` has been merged: [PR #857](https://github.com/symengine/symengine/pull/857)
+* Initial Multivariate PR: [PR #819](https://github.com/symengine/symengine/pull/819)
+  * Closed
 * Multivariate Polynomials: [PR #913](https://github.com/symengine/symengine/pull/913)
-  * Also see [PR #924](https://github.com/symengine/symengine/pull/924) and [PR #925](https://github.com/symengine/symengine/pull/925)
+  * Also see [PR #924](https://github.com/symengine/symengine/pull/924) and [PR #925](https://github.com/symengine/symengine/pull/925) (PR #925 merged)
+  * Later moved to [PR #947](https://github.com/symengine/symengine/pull/947). See PR #950.
   * Final PR with all functionalities of Multivariate Polynomials (has been merged, finally!): [PR #950](https://github.com/symengine/symengine/pull/950)
 * Fast Series Expansion (attempt at faster polynomial multiplication with algorithms such as Fast Fourier Transform): [PR #931](https://github.com/symengine/symengine/pull/931)
   * Closed
 * Structure change of `UnivariateExprPolynomial` and `UnivariatePolynomial` (has been merged): [PR #940](https://github.com/symengine/symengine/pull/940)
 * Multivariate Polynomial Mutable Architecture change: [PR #967](https://github.com/symengine/symengine/pull/967)
-* Multivariate Series:
+  * The changes here was moved to PR #968
+* Karatsuba polynomial multiplication for univariate polynomials: [PR #958](https://github.com/symengine/symengine/pull/958)
+  * Will be closed
+* Multivariate Series: [PR #968](https://github.com/symengine/symengine/pull/968)
 
 ## Univariate Series
 * From the following, we were deciding which would be best: <br/>
