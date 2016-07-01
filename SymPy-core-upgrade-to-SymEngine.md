@@ -45,4 +45,4 @@ from sympy.old_core_api import Add
 
 * The validation in step 3. is crucial. It ensures that our (inevitably) imperfect test suite can still be used to check that the old API implemented using SymEngine always returns the same results as SymPy core. This also checks that the caching in SymPy core works just like SymEngine, that is not cached.
 
-* We might want to have a pure Python reference implementation of the core, that way that could be the default core in SymPy, and people can then optionally switch to use SymEngine. We need to decide whether the reference implementation should use the old API, or rather the SymEngine's API. If the old API, then we need to keep the wrapper in `old_mesh_api.py` around.
+* We might want to have a pure Python reference implementation of the core, that way that could be the default core in SymPy, and people can then optionally switch to use SymEngine. We need to decide whether the reference implementation should use the old API, or rather the SymEngine's API. If the old API, then we need to keep the wrapper in `old_core_api.py` around.
