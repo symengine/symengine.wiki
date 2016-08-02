@@ -87,13 +87,13 @@ Prerequisites
 
 To install do
 
-     cmake -G "Visual Studio 14 2015 Win64" -DCOMMON_DIR=/path/to/mpir/output/directory .
+     cmake -G "Visual Studio 14 2015 Win64" -DCMAKE_PREFIX_PATH=/path/to/mpir/output/directory .
      cmake --build . --config Release (or Debug)
      cmake --build . --target install
 
 For Win32 Platform
 
-     cmake -G "Visual Studio 14 2015" -DCOMMON_DIR=/path/to/mpir/output/directory .
+     cmake -G "Visual Studio 14 2015" -DCMAKE_PREFIX_PATH=/path/to/mpir/output/directory .
 
 #### With MinGW
 
@@ -104,7 +104,7 @@ Add `mingw-get` to `PATH` and then
 
 To install do
 
-     cmake -G "MinGW Makefiles" -DCOMMON_DIR=C:\MinGW .
+     cmake -G "MinGW Makefiles" -DCMAKE_PREFIX_PATH=C:\MinGW .
      cmake --build . 
      cmake --build . --target install 
 
@@ -114,7 +114,7 @@ Compile gmp with MinGW-w64 and MSYS.
 
 To install do
 
-     cmake -G "MinGW Makefiles" -DCOMMON_DIR=C:\MinGW .
+     cmake -G "MinGW Makefiles" -DCMAKE_PREFIX_PATH=C:\MinGW .
      cmake --build .
      cmake --build . --target install
 
