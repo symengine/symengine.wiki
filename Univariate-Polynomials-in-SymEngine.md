@@ -9,7 +9,8 @@ The advantage of maintaining a standard set of overloads for the containers is t
 ```c++
 template <typename Poly>
 RCP<const Poly> mul_upoly(const Poly &a, const Poly &b)
-{
+{	
+	// get_poly returns the internal container 
     auto dict = a.get_poly();
     dict *= b.get_poly();
     return Poly::from_container(a.get_var(), std::move(dict));
@@ -76,3 +77,11 @@ class URatPoly : USymEnginePoly<URatDict, URatPolyBase>
 class UIntPolyPir : UPiranhaPoly<piranha::poly, UIntPolyBase>
 class URatPolyFlint : UFlintPoly<flint::poly, URatPolyBase>
 ```
+
+## What Remains
+
+Right now, general purpose functions like `add_upoly` take in polynomials of the same type. They need to be generalized for all types of polynomials as arguments. This will involve converting one of the polynomials into the type of the other, and then using the already existing `add_upoly` function.
+
+SymEngine polynomials require implementation of `gcd` and `lcm`. Also faster algorithmic techniques can be used for the `multi_eval` function.
+
+Many helper functions can be added to help the end user like `is_zero`, `is_one` etc.
