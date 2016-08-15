@@ -3,7 +3,7 @@
 Install Prerequisites
 
 - CMake v2.8.5 or above
-- GMP 5.0 or above with C++ bindings
+- GMP 5.0 or above
 - C++ compiler with C++11 features
 
 How to obtain these using package managers are given below
@@ -60,8 +60,6 @@ To install do
 
 #### With gcc
 
-##### OS X 10.8 or below
-
 Prerequisites
 
 - g++ v4.8 or above
@@ -72,10 +70,6 @@ To install do
     make
     make install
 
-##### OS X 10.9 or above
-
-Follow above instructions and compile GMP v5.0 or above with C++ support (Until https://github.com/sympy/symengine/issues/478 is resolved)
-
 ### Windows
 
 #### With MSVC
@@ -83,7 +77,7 @@ Follow above instructions and compile GMP v5.0 or above with C++ support (Until 
 Prerequisites
 
 - MSVC 14 2015
-- MPIR with C++ bindings installed. Rename mpir libraries to gmp accordingly.
+- MPIR. Rename mpir libraries to gmp accordingly.
 
 To install do
 
