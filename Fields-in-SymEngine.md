@@ -7,8 +7,26 @@ This allows us to use, `add_poly`, `mul_poly` and other Univariate Polynomial fu
 
 [About Univariate Polynomial](https://github.com/symengine/symengine/wiki/Univariate-Polynomials-in-SymEngine)
 
-And the various operations of a finite field are implemented in `GaloisFieldDict` class.
-The `GaloisFieldDict` is a dense reresentation, having a vector of `integer_class` with size equal to `polynomial's degree + 1` named `dict_` and an `integer_class` object for storing the characteristics of the field name `modulo_`.
+`GaloisField` as it is derived from `UIntPolyBase`, we have the private variable `poly_` which is of type `GaloisFieldDict` and `var_` which stores the variable name of polynomial. So, with a `GaloisField` object we can represent a polynomial in different fields, like:
+```
+GaloisField::from_vec(x, {17_z, 0_z, 7_z, 9_z, 7_z, 14_z}, 7_z);
+```
+represents `14*x**5 + 7*x**4 + 9*x**3 + 7*x**2 + 17` in `GF(7)` i.e. `2*x**3 + 3`.
+And all the operations which can be done on Univariate Integer Polynomial can be done on it, like:
+```
+    RCP<const Symbol> x = symbol("x");
+    a = {1_z, 2_z, 3_z};
+    r1 = GaloisField::from_vec(x, a, 11_z); // 3*x**2 + 2*x + 1
+    r2 = neg_upoly(*r1); // negates the polynomial in the field
+    REQUIRE(r2->__str__() == "8*x**2 + 9*x + 10");
+    r2 = add_upoly(*r1, *GaloisField::from_vec(x, {4_z, 13_z}, 11_z)); // adds `2*x + 4` to `r1`
+    REQUIRE(r2->__str__() == "3*x**2 + 4*x + 5");
+    r2 = sub_upoly(*r1, *GaloisField::from_vec(x, {1_z, 13_z}, 11_z)); // subtracts `13*x + 1` from `r1`
+    REQUIRE(r2->__str__() == "3*x**2");
+```
+
+And apart from it, The various operations of a finite field are implemented in `GaloisFieldDict` class.
+The `GaloisFieldDict` is a dense representation, having a vector of `integer_class` with size equal to `polynomial's degree + 1` named `dict_` and an `integer_class` object for storing the characteristics of the field name `modulo_`.
 
 Example a polynomial:
 ```C++
