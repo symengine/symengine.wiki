@@ -18,7 +18,7 @@ Travis tests the following compilers and platforms with every commit:
 AppVeyor tests with every commit:
 
 * gcc 4.9.1 on Windows (MinGW)
-* gcc 4.9.1 on Windows (MinGW-w64)
+* gcc 4.8.5 on Windows (MinGW-w64)
 
 ## Clang
 
