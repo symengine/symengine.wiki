@@ -33,7 +33,7 @@ Tested manually.
 
 | Git Commit        | icpc version           | Status  |
 | ------------- |:-------------:| -----:|
-| [59e9d87cab3fbc8a39c0806d22b4cee951c82541](https://github.com/sympy/symengine/commit/59e9d87cab3fbc8a39c0806d22b4cee951c82541)      | 16.0.2 | Pass |
+| [v0.2.0](https://github.com/symengine/symengine/tree/v0.2.0)      | 16.0.2 | Pass |
 
 Status "Pass": Compiles in both Debug/Release modes and all tests pass.
 
