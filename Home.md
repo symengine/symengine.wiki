@@ -3,6 +3,7 @@ Welcome to the SymEngine wiki!
 * [Building SymEngine](https://github.com/sympy/symengine/wiki/Building-SymEngine)
 * [Compiler Support](https://github.com/sympy/symengine/wiki/Compiler-Support)
 * [Using SymEngine from a C++ project](https://github.com/symengine/symengine/wiki/Using-SymEngine-from-a-Cpp-project)
+* [Projects using SymEngine](https://github.com/symengine/symengine/wiki/Projects-using-SymEngine)
 
 Beginner Contributor Guides
 
