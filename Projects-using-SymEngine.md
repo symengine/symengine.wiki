@@ -1,0 +1,11 @@
+### Python
+- [pycftboot](https://github.com/cbehan/pycftboot) - A free frontend for the conformal bootstrap
+- [supercft](https://github.com/t-olson/supercft) - Superconformal bootstrap in 2<d<4.
+- [pyodesys](https://github.com/bjodah/pyodesys) - Straightforward numerical integration of symbolically defined ODE systems
+- [pyneqsys](https://github.com/bjodah/pyneqsys) - Solve symbolically defined systems of non-linear equations numerically.
+- [chempy](https://github.com/bjodah/chempy) - Python package useful for (physical) chemistry
+- [sym](https://github.com/bjodah/sym) - Unified interface to symbolic manipulation libraries in Python
+- [pyProximation](https://github.com/mghasemi/pyProximation) - Solve systems of integro-differential equations
+
+### Julia
+- [dolang](https://github.com/EconForge/dolang) - Dolo modeling language
