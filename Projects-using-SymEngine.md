@@ -9,3 +9,4 @@
 
 ### Julia
 - [dolang](https://github.com/EconForge/dolang) - Dolo modeling language
+- [ParameterizedFunctions.jl](https://github.com/JuliaDiffEq/ParameterizedFunctions.jl) - Functions with parameters for differnetial equations
