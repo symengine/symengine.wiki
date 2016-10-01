@@ -6,6 +6,7 @@
 - [chempy](https://github.com/bjodah/chempy) - Python package useful for (physical) chemistry
 - [sym](https://github.com/bjodah/sym) - Unified interface to symbolic manipulation libraries in Python
 - [pyProximation](https://github.com/mghasemi/pyProximation) - Solve systems of integro-differential equations
+- [sympy](https://github.com/sympy/sympy) - A computer algebra system written in pure Python
 
 ### Julia
 - [dolang](https://github.com/EconForge/dolang) - Dolo modeling language
