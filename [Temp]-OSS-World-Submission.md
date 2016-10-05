@@ -14,13 +14,13 @@
 
 ## Wrappers for other languages
 
-# Code Quality
+## Code Quality
 
-### Well defined review rocess
+#### Well defined review rocess
 
-### Continuos integration & testing
+#### Continuos integration & testing
 
-### Formatting & others
+#### Formatting & others
 
 ## Liberal license
 
