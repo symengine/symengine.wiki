@@ -175,7 +175,9 @@ throws_as(parse(s), ParseError);
 SymEngine has dense as well as sparse matrices implemented. Basic algebra of matrices and a variety of decompositions including fraction free decompositions have been implemented.
 
 ```cpp
-one, mone, two, zero, four = integer(1), integer(-1), integer(2), integer(0), integer(4);
+RCP<const Basic> one = integer(1), mone = integer(-1);
+RCP<const Basic> two = integer(2), four = integer(4);
+
 DenseMatrix A = DenseMatrix(3, 3, {one, two, mone, 
                                    one, zero, one, 
                                    two, mone, four});
@@ -264,7 +266,7 @@ RCP<const UIntPoly> poly, t1, t2, t3;
 
 // we can do
 s = "2*(x+1)**10 + 3*(x+2)**5";
-poly1 = from_basic<UIntPoly>(parse(s));
+poly = from_basic<UIntPoly>(parse(s));
 
 // instead of
 t1 = pow_upoly(*UIntPoly::from_vec(x, {{1_z, 1_z}}), 10);
