@@ -27,7 +27,7 @@ git checkout -b myfeaturebranch
 ```
 * All your work will now be done on this branch.
 
-##Commiting code (to be done before EACH commit)
+##Committing code (to be done before EACH commit)
 * After making the necessary changes for you feature, make and test
 ```
 cmake . (with optional parameters)
@@ -46,7 +46,7 @@ ctest
 ```
 git push origin myfeaturebranch
 ```
-* Goto symengine/symengine and create a PR from user/myfeaturebranch to symengine/master
+* Go to symengine/symengine and create a PR from user/myfeaturebranch to symengine/master
 
 ##New commits after sending in the PR
 * If you need to make changes to your PR, just commit the changes (while following the above rules) and just push it to the new branch at your own remote. The PR will be automatically updated.
