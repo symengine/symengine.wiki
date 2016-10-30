@@ -111,7 +111,7 @@ The output of this benchmark on the current `unordered_map` implementation is as
     1000 terms by 1000 terms: 4601ms
     2000 terms by 2000 terms: 18773ms
 
-The output of this benchmark with the `unordered_map` repaced with an ordered  map are 
+The output of this benchmark with the `unordered_map` replaced with an ordered  map are 
 
     Smallnum: 72ms
     Bignum: 71ms
