@@ -8,6 +8,7 @@
 - [pyProximation](https://github.com/mghasemi/pyProximation) - Solve systems of integro-differential equations
 - [sympy](https://github.com/sympy/sympy) - A computer algebra system written in pure Python
 - [FloBaRoID](https://github.com/kjyv/FloBaRoID) - Framework for dynamical system identification of floating-base rigid body tree structures
+- [pymbolic](https://github.com/inducer/pymbolic) - A simple package to do symbolic math (focus on code gen and DSLs)
 
 ### Julia
 - [dolang](https://github.com/EconForge/dolang) - Dolo modeling language
