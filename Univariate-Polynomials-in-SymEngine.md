@@ -68,7 +68,7 @@ class URatPolyBase : UNonExprPoly<D, rational_class>
 
 // a specific implementation
 // similar classes like UPiranhaPoly/UFlintPoly
-template <template <typename X> class BaseType, typename D>
+template <typename D, template <typename X> class BaseType>
 class USymEnginePoly : BaseType<D>
 
 // end classes (few examples)
