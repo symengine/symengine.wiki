@@ -23,7 +23,7 @@ and be used by any univariate polynomial class.
 
 Currently SymEngine has three types of polynomial classes for both integer and rational coefficient polynomials. They differ only in how their respective containers are implemented. So, we have `UIntPoly` and `URatPoly` as the SymEngine polynomials, `UIntPolyFlint` and `URatPolyFlint` as the Flint polynomials and finally, `UIntPolyPiranha` and `URatPolyPiranha` as the piranha polynomials. All of these can be used like any other symbolic inside SymEngine. Each of the three variants should behave identical to each other for an end user. The only difference is the internal container structure and implementation. It's a choice for the user depending on the type of polynomials and the manipulation they want to perform.
 
-Each of these has the standard member functions `get_coeff`, `get_var`, `get_degree`, `as_symbolic`, `get_lc`, `eval` and `multi_eval` implemented.
+Each of these have the standard member functions `get_coeff`, `get_var`, `get_degree`, `as_symbolic`, `get_lc`, `eval` and `multi_eval` implemented. All of them also have a `from_poly` static function which maybe used to convert one polynomial type to another.
 
 The common functionalities as of now for all of above mentioned polynomials are `add_upoly`, `sub_upoly`, `mul_upoly`, `neg_upoly`, `divides_upoly`. All of them also have ordered iterators implemented which
 can be used in the following way. They iterate over only the non-zero coefficients in the polynomial.
@@ -85,3 +85,4 @@ Right now, general purpose functions like `add_upoly` take in polynomials of the
 SymEngine polynomials require implementation of `gcd` and `lcm`. Also faster algorithmic techniques can be used for the `multi_eval` function.
 
 Many helper functions can be added to help the end user like `is_zero`, `is_one` etc.
+
