@@ -8,7 +8,7 @@ Install Prerequisites
 
 How to obtain these using package managers are given below
 
-###Linux
+### Linux
 
 #### Using gcc (Recommended)
 
