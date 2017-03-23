@@ -12,15 +12,15 @@ One of the goals of SymEngine is to provide a backend for SymPy. This page descr
 1. Determine what SymPy classes and files belong to the core.
 
 2. Create an `old_core_api.py` module, which will define the API to the core, the implementation will just import things from the current core, like this:
-   ```
+```
 from sympy.core import Add, Mul, Integer, ...
 ```
    All client code (that is, the rest of SymPy that uses the core) will access things from the core through `old_core_api.py` only, e.g.:
-   ```
+```
 from sympy.core import Add
 ```
 will be changed to
-   ```
+```
 from sympy.old_core_api import Add
 ```
    After this is done, the whole SymPy accesses the core through one file `old_core_api.py`.
