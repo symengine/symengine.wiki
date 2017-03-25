@@ -7,10 +7,10 @@ f * (f + w)
 ```
 Result being a 6272 term expression
 
-#####Results of `expand2` <br/>
+##### Results of `expand2` <br/>
 [`expand2`](https://github.com/sympy/symengine/blob/master/benchmarks/expand2.cpp) uses regular SymEngine expressions
 
-######On master
+###### On master
 ```
 836ms
 831ms
@@ -27,7 +27,7 @@ Maximum: 845ms <br/>
 Minimum: 829ms <br/>
 Average: 853.3ms <br/>
 
-######On packint
+###### On packint
 ```
 1106ms
 1110ms
@@ -44,9 +44,9 @@ Maximum: 1133ms <br/>
 Minimum: 1101ms <br/>
 Average: 1109.8ms <br/>
 
-#####Results of `expand2b` <br/>
+##### Results of `expand2b` <br/>
 [`expand2b`](https://github.com/sympy/symengine/blob/master/benchmarks/expand2b.cpp) uses the structure and `poly_mul` that resides in the [`rings`](https://github.com/sympy/symengine/blob/master/src/rings.cpp) <br/>
-######On `master` <br/>
+###### On `master` <br/>
 Example run: 
 ```
 sumith@sumith-Lenovo-Z50-70:~/github/csympy/benchmarks$ sudo nice -n -19 ./expand2b
@@ -55,7 +55,7 @@ poly_mul stop
 95ms
 number of terms: 6272
 ```
-######On master
+###### On master
 ```
 94ms
 97ms
@@ -72,7 +72,7 @@ Maximum: 97ms <br/>
 Minimum: 93ms <br/>
 Average: 94.6ms <br/>
 
-######On packint <br/>
+###### On packint <br/>
 Example run: 
 ```
 sumith@sumith-Lenovo-Z50-70:~/github/csympy/benchmarks$ sudo nice -n -19 ./expand2b
@@ -98,8 +98,8 @@ Maximum: 110ms <br/>
 Minimum: 105ms <br/>
 Average: 106.6ms <br/>
 
-#####Why is there a slowdown in packint branch for expand and expand2b?
-#####Results of `expand2c`
+##### Why is there a slowdown in packint branch for expand and expand2b?
+##### Results of `expand2c`
 The most recent `expand2c` uses the structure that uses `piranha::integer` from [Piranha](https://github.com/bluescarni/piranha). The new `rings.cpp` can be found [here](https://github.com/Sumith1896/csympy/blob/packint/src/rings.cpp)
 Example run: 
 ```
@@ -127,7 +127,7 @@ Minimum: 26ms <br/>
 Average: 26.4ms <br/>
 
 
-#####Results of `expand2d` <br/>
+##### Results of `expand2d` <br/>
 Example run: 
 ```
 sumith@sumith-Lenovo-Z50-70:~/github/csympy/benchmarks$ sudo nice -n -19 ./expand2d
@@ -160,7 +160,7 @@ Maximum: 15ms <br/>
 Minimum: 14ms <br/>
 Average: 14.3ms <br/>
 
-#####[`Piranha`](https://github.com/bluescarni/piranha) results
+##### [`Piranha`](https://github.com/bluescarni/piranha) results
 The [`fateman1_perf`](https://github.com/bluescarni/piranha/blob/master/tests/fateman1.hpp) was re-written with the following benchmark. <br/>
 Example run: 
 ```
