@@ -1,4 +1,4 @@
-##Getting Started (to be done once)
+## Getting Started (to be done once)
 
 * Fork `symengine/symengine` to `user/symengine`
 * Clone the repository
@@ -15,7 +15,7 @@ Linux  : `sudo apt-get install clang-format-3.7`
 
 Mac OS : `brew install clang-format`
 
-##Starting on a new feature/bug-fix (to be done for each PR)
+## Starting on a new feature/bug-fix (to be done for each PR)
 * Switch branch to master and get the latest master from symengine/symengine
 ```
 git checkout master
@@ -27,7 +27,7 @@ git checkout -b myfeaturebranch
 ```
 * All your work will now be done on this branch.
 
-##Committing code (to be done before EACH commit)
+## Committing code (to be done before EACH commit)
 * After making the necessary changes for you feature, make and test
 ```
 cmake . (with optional parameters)
@@ -41,14 +41,14 @@ ctest
 ```
 * Make sure the tests and code is formatted before committing
 
-##After committing changes
+## After committing changes
 * Once all your code has been committed, you need to create a PR
 ```
 git push origin myfeaturebranch
 ```
 * Go to symengine/symengine and create a PR from user/myfeaturebranch to symengine/master
 
-##New commits after sending in the PR
+## New commits after sending in the PR
 * If you need to make changes to your PR, just commit the changes (while following the above rules) and just push it to the new branch at your own remote. The PR will be automatically updated.
 * If your build fails only due to styling issues, or a trivial mistake, do not add another commit. Instead amend the last commit. You need to send in a force push, if you've changed already existing commits.
 ```
