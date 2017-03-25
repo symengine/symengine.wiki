@@ -111,7 +111,7 @@ To install do
      cmake -G "MinGW Makefiles" -DCMAKE_PREFIX_PATH=C:\MinGW .
      cmake --build .
      cmake --build . --target install
-
+<!---
 ### Installing into Sage
 
 Login into [SageMath Cloud](https://cloud.sagemath.com/), then:
@@ -139,3 +139,4 @@ sage: e = (x**y+y**z+z**x+1)**15
 sage: f = e*(e+1)
 sage: g = f.expand()
 ```
+-->
