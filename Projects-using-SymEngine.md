@@ -14,3 +14,6 @@
 ### Julia
 - [dolang](https://github.com/EconForge/dolang) - Dolo modeling language
 - [ParameterizedFunctions.jl](https://github.com/JuliaDiffEq/ParameterizedFunctions.jl) - Functions with parameters for differential equations
+
+### Scilab
+- [SYMSCI](http://www.kybdr.de/software) - Symbolic Math Toolbox for Scilab (SYMSCI)
