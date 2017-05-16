@@ -7,4 +7,5 @@ Bug Fixes
  - `NaN` and `inf`s in `JuliaStrPrinter` - #1258
 
 New Functionality
+ - Functions `column_exchange_dense`, `row_join`, `col_join`, `row_del` and `col_del` in class `DenseMatrix` - #1269
  - New functions `vecbasic_set`, `vecbasic_erase` in CWrappers - #1264
