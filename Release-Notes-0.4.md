@@ -8,4 +8,4 @@ Bug Fixes
 
 New Functionality
  - Functions `column_exchange_dense`, `row_join`, `col_join`, `row_del` and `col_del` in class `DenseMatrix` - #1269
- - New functions `vecbasic_set`, `vecbasic_erase` in CWrappers - #1264
+ - New functions `vecbasic_set`, `vecbasic_erase`, `setbasic_erase` in CWrappers - #1264, #1272
