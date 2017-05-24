@@ -12,3 +12,4 @@ New Functionality
  - Functions `column_exchange_dense`, `row_join`, `col_join`, `row_del` and `col_del` in class `DenseMatrix` - #1269
  - New functions `vecbasic_set`, `vecbasic_erase`, `setbasic_erase` in CWrappers - #1264, #1272
  - New functions `number_is_zero`, `number_is_positive`, `number_is_negative`, `number_is_complex` in CWrappers - #1256
+ - New functions `dense_matrix_row_join`, `dense_matrix_col_join` in CWrappers - #1273
