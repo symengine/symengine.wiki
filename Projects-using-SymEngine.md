@@ -10,6 +10,7 @@
 - [FloBaRoID](https://github.com/kjyv/FloBaRoID) - Framework for dynamical system identification of floating-base rigid body tree structures
 - [pymbolic](https://github.com/inducer/pymbolic) - A simple package to do symbolic math (focus on code gen and DSLs)
 - [RT1](https://github.com/pygeo/rt1) - bistatic scattering model for first order scattering of random media
+- [sumpy](https://github.com/inducer/sumpy) - Symbolic code generators for multipole and local expansions and translations
 
 ### Julia
 - [dolang](https://github.com/EconForge/dolang) - Dolo modeling language
