@@ -1,5 +1,4 @@
 Breaking Changes
- - `Travis` update for `flint-dev - #1275
  - `complex_*real_part`, `complex_*imaginary_part` are replaced by methods `complex_base_real_part` and `complex_base_imaginary_part` - #1263
  - `real_mpfr_is_zero`, `complex_mpc_is_zero` is replaced by method `number_is_zero` - #1256
  - `basic_number_sign` is replaced by methods `number_is_zero`, `number_is_positive`, `number_is_negative` - #1256
