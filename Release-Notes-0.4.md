@@ -1,7 +1,8 @@
 Breaking Changes
- - `complex_*real_part`, `complex_*imaginary_part` are replaced by methods `complex_base_real_part` and `complex_base_imaginary_part`. #1263
- - `real_mpfr_is_zero`, `complex_mpc_is_zero` is replaced by method `number_is_zero` #1256
- - `basic_number_sign` is replaced by methods `number_is_zero`, `number_is_positive`, `number_is_negative` #1256
+ - `Travis` update for `flint-dev - #1275
+ - `complex_*real_part`, `complex_*imaginary_part` are replaced by methods `complex_base_real_part` and `complex_base_imaginary_part` - #1263
+ - `real_mpfr_is_zero`, `complex_mpc_is_zero` is replaced by method `number_is_zero` - #1256
+ - `basic_number_sign` is replaced by methods `number_is_zero`, `number_is_positive`, `number_is_negative` - #1256
 
 Bug Fixes
  - Add `oo` and `zoo` to the parser - #1261
@@ -9,7 +10,9 @@ Bug Fixes
  - `NaN` and `inf`s in `JuliaStrPrinter` - #1258
 
 New Functionality
+ - `Relationals` - #1276
+ - `Flint` wrappers for `factorization` - #1274
+ - New functions `dense_matrix_row_join`, `dense_matrix_col_join` in CWrappers - #1273 
  - Functions `column_exchange_dense`, `row_join`, `col_join`, `row_del` and `col_del` in class `DenseMatrix` - #1269
  - New functions `vecbasic_set`, `vecbasic_erase`, `setbasic_erase` in CWrappers - #1264, #1272
  - New functions `number_is_zero`, `number_is_positive`, `number_is_negative`, `number_is_complex` in CWrappers - #1256
- - New functions `dense_matrix_row_join`, `dense_matrix_col_join` in CWrappers - #1273
