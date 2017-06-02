@@ -9,7 +9,7 @@ Bug Fixes
  - `NaN` and `inf`s in `JuliaStrPrinter` - #1258
 
 New Functionality
- - `Relationals` - #1276
+ - `Relationals` - #1276, #1279, #1280
  - `Flint` wrappers for `factorization` - #1274
  - New functions `dense_matrix_row_join`, `dense_matrix_col_join` in CWrappers - #1273 
  - Functions `column_exchange_dense`, `row_join`, `col_join`, `row_del` and `col_del` in class `DenseMatrix` - #1269
