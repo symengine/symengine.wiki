@@ -9,6 +9,8 @@ Bug Fixes
  - `NaN` and `inf`s in `JuliaStrPrinter` - #1258
 
 New Functionality
+ - Vector-specific methods `dot` and `cross` - #1286
+ - `Dummy` class - #1284
  - `Relationals` - #1276, #1279, #1280
  - `Flint` wrappers for `factorization` - #1274
  - New functions `dense_matrix_row_join`, `dense_matrix_col_join` in CWrappers - #1273 
