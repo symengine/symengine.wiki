@@ -28,4 +28,8 @@ Thoughts on current and future development
 * [SymEngine memory model](https://github.com/symengine/symengine/wiki/SymEngine-memory-model)
 * [SymPy core upgrade to SymEngine](https://github.com/symengine/symengine/wiki/SymPy-core-upgrade-to-SymEngine)
 
+Release notes
+* Release notes for upcoming [release 0.4](https://github.com/symengine/symengine/wiki/Release-Notes-0.4)
+
 List of all the pages in this wiki [here](https://github.com/sympy/symengine/wiki/_pages).
+
