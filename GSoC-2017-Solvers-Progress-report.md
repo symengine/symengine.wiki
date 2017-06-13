@@ -11,6 +11,7 @@
 | ---------- | --------------- | ----- | ---------- |
 | Community Bonding | FLINT wrappers for factorisation | [blog](https://ranjithkumar007.github.io/2017/05/25/Community-Bonding-Period/) | [#1274](https://github.com/symengine/symengine/pull/1274)[#1275](https://github.com/symengine/symengine/pull/1275) [#1258](https://github.com/symengine/symengine/pull/1258)
 | Week 1 | Complement, set_intersection and set_complement | [blog](https://ranjithkumar007.github.io/2017/06/05/Improve-Sets-Module-The-Beginning/) | [#1281](https://github.com/symengine/symengine/pull/1281/) | 
+| Week 2 | ConditionSet, ImageSet | [blog](https://ranjithkumar007.github.io/2017/06/13/Improve-Sets-Module-Part-II/) | [#1291](https://github.com/symengine/symengine/pull/1291), [#1293](https://github.com/symengine/symengine/pull/1293)
 
 
 ###### Minutes of Meeting:
@@ -29,5 +30,20 @@
   - Get this [#1281](https://github.com/symengine/symengine/pull/1281) PR merged in.
   - Figure out the neccessity of `ConditionSet` and start working on `ImageSet`
   
-Pull Requests ready for a review : 
+Pull Requests ready for a review: 
   - [#1281](https://github.com/symengine/symengine/pull/1281)
+
+### Meeting #02
+* Date: 11th May, 2017
+* Time: 11:20 PM - 11:50 PM (IST)
+* Attendees: Amit Kumar and Ranjith Kumar
+
+  - Review of the work in this week
+  - Discussion on whether or not to simplify `Contains` in `And`.
+* Goals:
+  - Get the two PRs merged in.
+  - start working on lower degree polynomial solvers.
+
+Pull Requests ready for a review: 
+  - [#1291](https://github.com/symengine/symengine/pull/1291)
+  - [#1293](https://github.com/symengine/symengine/pull/1293)
