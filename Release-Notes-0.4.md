@@ -9,6 +9,7 @@ Bug Fixes
  - `NaN` and `inf`s in `JuliaStrPrinter` - #1258
 
 New Functionality
+ - `Sign` class - #1287
  - Vector-specific methods `dot` and `cross` - #1286
  - `Dummy` class - #1284
  - `Relationals` - #1276, #1279, #1280
