@@ -9,6 +9,8 @@ Bug Fixes
  - `NaN` and `inf`s in `JuliaStrPrinter` - #1258
 
 New Functionality
+ - `ConditionSet` - #1291
+ - `Floor` and `Ceiling` classes - #1290
  - `Sign` class - #1287
  - Vector-specific methods `dot` and `cross` - #1286
  - `Dummy` class - #1284
