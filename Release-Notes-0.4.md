@@ -4,11 +4,14 @@ Breaking Changes
  - `basic_number_sign` is replaced by methods `number_is_zero`, `number_is_positive`, `number_is_negative` - #1256
 
 Bug Fixes
+ - Additional comparison clause in `Dummy::compare` - #1304
+ - Updated `Appveyor` tests - #1299
  - Add `oo` and `zoo` to the parser - #1261
  - Fix segmentation fault in `LLVMDoubleVisitor` - #1260
  - `NaN` and `inf`s in `JuliaStrPrinter` - #1258
 
 New Functionality
+ - Solvers - #1296
  - `Floor` and `Ceiling` classes - #1297 and #1290
  - `Conjugate` class - #1295
  - `ConditionSet` - #1291
