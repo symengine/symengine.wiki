@@ -14,7 +14,7 @@
 | Week 2 | ConditionSet, ImageSet | [blog](https://ranjithkumar007.github.io/2017/06/13/Improve-Sets-Module-Part-II/) | [#1291](https://github.com/symengine/symengine/pull/1291), [#1293](https://github.com/symengine/symengine/pull/1293)
 | Week 3| Improvements in ConditionSet | [blog](https://ranjithkumar007.github.io/2017/06/20/Solvers/) | [#1291](https://github.com/symengine/symengine/pull/1291)
 | Week 4, 5 | Polynomial Solvers | [blog](https://ranjithkumar007.github.io/2017/07/03/Solvers-Part-II/) | [#1296](https://github.com/symengine/symengine/pull/1296), [#1301](https://github.com/symengine/symengine/pull/1301)
-|Week 6 | Trigonometric Solvers | [blog](https://ranjithkumar007.github.io/2017/07/11/Trigonometric-Solvers/) | [#1305](https://github.com/symengine/symengine/pull/1305) 
+|Week 6 | Trigonometric Solvers | [blog](https://ranjithkumar007.github.io/2017/07/11/Trigonometric-Solvers/) | [#1305](https://github.com/symengine/symengine/pull/1305), [#1304](https://github.com/symengine/symengine/pull/1304)
 
 
 ###### Minutes of Meeting:
