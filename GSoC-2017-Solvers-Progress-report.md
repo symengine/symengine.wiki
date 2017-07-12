@@ -12,6 +12,9 @@
 | Community Bonding | FLINT wrappers for factorisation | [blog](https://ranjithkumar007.github.io/2017/05/25/Community-Bonding-Period/) | [#1274](https://github.com/symengine/symengine/pull/1274)[#1275](https://github.com/symengine/symengine/pull/1275) [#1258](https://github.com/symengine/symengine/pull/1258)
 | Week 1 | Complement, set_intersection and set_complement | [blog](https://ranjithkumar007.github.io/2017/06/05/Improve-Sets-Module-The-Beginning/) | [#1281](https://github.com/symengine/symengine/pull/1281/) | 
 | Week 2 | ConditionSet, ImageSet | [blog](https://ranjithkumar007.github.io/2017/06/13/Improve-Sets-Module-Part-II/) | [#1291](https://github.com/symengine/symengine/pull/1291), [#1293](https://github.com/symengine/symengine/pull/1293)
+| Week 3| Improvements in ConditionSet | [blog](https://ranjithkumar007.github.io/2017/06/20/Solvers/) | [#1291](https://github.com/symengine/symengine/pull/1291)
+| Week 4, 5 | Polynomial Solvers | [blog](https://ranjithkumar007.github.io/2017/07/03/Solvers-Part-II/) | [#1296](https://github.com/symengine/symengine/pull/1296), [#1301](https://github.com/symengine/symengine/pull/1301)
+|Week 6 | Trigonometric Solvers | [blog](https://ranjithkumar007.github.io/2017/07/11/Trigonometric-Solvers/) | [#1305](https://github.com/symengine/symengine/pull/1305) 
 
 
 ###### Minutes of Meeting:
@@ -22,9 +25,9 @@
 * Attendees: Amit Kumar, Sumith Kulal, Isuru Fernando and Ranjith Kumar
 
   - Review of the work till now
-  - Discussion on priority of implementing factorisation of cyclotomic polynomials. Finalised to push this work to later part of GSoC (after we are done with polynomial and trignometric solvers).
+  - Discussion on the priority of implementing factorisation of cyclotomic polynomials. Finalised to push this work to later part of GSoC (after we are done with polynomial and trigonometric solvers).
   - ReThink on whether or not to implement `ConditionSet`
-  - Setting up progress report.
+  - Setting up a progress report.
 
 * Goals:
   - Get this [#1281](https://github.com/symengine/symengine/pull/1281) PR merged in.
