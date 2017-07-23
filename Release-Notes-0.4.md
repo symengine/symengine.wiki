@@ -9,9 +9,12 @@ Bug Fixes
  - Add `oo` and `zoo` to the parser - #1261
  - Fix segmentation fault in `LLVMDoubleVisitor` - #1260
  - `NaN` and `inf`s in `JuliaStrPrinter` - #1258
-
+ - The base classes for inverse trigonometric and inverse hyperbolic functions are now `InverseTrigFunction` and `InverseHyperbolicFunction` respectively. Base class for `TrigFunction` and `InverseTrigFunction` is `TrigBase`. Similarly, base class for `HyperbolicFunction` and `InverseHyperbolicFunction` is `HyperbolicBase`. #1309
+ 
 New Functionality
- - Solvers - #1296
+ - `expand_as_exp()` member function is removed from derived classes of `TrigFunction` and `HyperbolicFunction` and implemented using visitor design pattern - #1309
+ - `as_real_imag`- #1310
+ - `Polynomial Solvers` - #1296
  - `Floor` and `Ceiling` classes - #1297 and #1290
  - `Conjugate` class - #1295
  - `ConditionSet` - #1291
