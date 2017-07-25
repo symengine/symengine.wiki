@@ -12,6 +12,7 @@ Bug Fixes
  - The base classes for inverse trigonometric and inverse hyperbolic functions are now `InverseTrigFunction` and `InverseHyperbolicFunction` respectively. Base class for `TrigFunction` and `InverseTrigFunction` is `TrigBase`. Similarly, base class for `HyperbolicFunction` and `InverseHyperbolicFunction` is `HyperbolicBase`. #1309
  
 New Functionality
+ - New functions `dense_matrix_row_del`, `dense_matrix_col_del` in `C` Wrappers and `row_insert` and `col_insert` in class `DenseMatrix`- #1313
  - `expand_as_exp()` member function is removed from derived classes of `TrigFunction` and `HyperbolicFunction` and implemented using visitor design pattern - #1309
  - `as_real_imag`- #1310
  - `Polynomial Solvers` - #1296
@@ -23,7 +24,7 @@ New Functionality
  - `Dummy` class - #1284
  - `Relationals` - #1276, #1279, #1280
  - `Flint` wrappers for `factorization` - #1274
- - New functions `dense_matrix_row_join`, `dense_matrix_col_join` in CWrappers - #1273 
+ - New functions `dense_matrix_row_join`, `dense_matrix_col_join` in `C` Wrappers - #1273 
  - Functions `column_exchange_dense`, `row_join`, `col_join`, `row_del` and `col_del` in class `DenseMatrix` - #1269
  - New functions `vecbasic_set`, `vecbasic_erase`, `setbasic_erase` in CWrappers - #1264, #1272
  - New functions `number_is_zero`, `number_is_positive`, `number_is_negative`, `number_is_complex` in CWrappers - #1256
