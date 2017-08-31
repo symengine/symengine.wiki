@@ -15,7 +15,21 @@
 | Week 3| Improvements in ConditionSet | [blog](https://ranjithkumar007.github.io/2017/06/20/Solvers/) | [#1291](https://github.com/symengine/symengine/pull/1291)
 | Week 4, 5 | Polynomial Solvers | [blog](https://ranjithkumar007.github.io/2017/07/03/Solvers-Part-II/) | [#1296](https://github.com/symengine/symengine/pull/1296), [#1301](https://github.com/symengine/symengine/pull/1301)
 |Week 6 | Trigonometric Solvers | [blog](https://ranjithkumar007.github.io/2017/07/11/Trigonometric-Solvers/) | [#1305](https://github.com/symengine/symengine/pull/1305), [#1304](https://github.com/symengine/symengine/pull/1304)
+| Week 7, 8 | Trigonometric Solvers | [blog](https://ranjithkumar007.github.io/2017/07/25/Trigonometric-Solvers-Part-II/) | [#1309](https://github.com/symengine/symengine/pull/1309), [#1310](https://github.com/symengine/symengine/pull/1310)
+| Week 9 | Fixes in ImageSet | [blog](https://ranjithkumar007.github.io/2017/08/01/Week-09/) | [#1314](https://github.com/symengine/symengine/pull/1314)
+| Week 10, 11 | System of Equations, EigenValues and xreplace | [blog](https://ranjithkumar007.github.io/2017/08/15/Week-10-&-11/) | [#1317](https://github.com/symengine/symengine/pull/1317), [#1319](https://github.com/symengine/symengine/pull/1319), [#1320](https://github.com/symengine/symengine/pull/1320)
+| Week 12 | Resolved Travis errors | [blog](https://ranjithkumar007.github.io/2017/08/15/Week-12/) | -
 
+Remaining Work as per proposal : 
+- completing `fu` and the PR [#1058](https://github.com/symengine/symengine/pull/1058) on interop of polynomials.
+
+PRs Pending(Need a review) : 
+- [#1305](https://github.com/symengine/symengine/pull/1305)
+- [#1317](https://github.com/symengine/symengine/pull/1317)
+- [#1319](https://github.com/symengine/symengine/pull/1319)
+
+Acknowledgement :  <br>
+I would like to express my special thanks of gratitude to all my mentors, Isuru and Ondrej for giving me a golden opportunity to do this project. This project couldn't have been possible without their constant support and guidance throughout the summers.
 
 ###### Minutes of Meeting:
 
