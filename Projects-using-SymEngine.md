@@ -12,7 +12,6 @@
 - [RT1](https://github.com/pygeo/rt1) - bistatic scattering model for first order scattering of random media
 - [sumpy](https://github.com/inducer/sumpy) - Symbolic code generators for multipole and local expansions and translations
 - [Causal-Fermion-System-of-Dirac-Sphere](https://github.com/BlackTeaAndCoffee/Causal-Fermion-System-of-Dirac-Sphere) - Causal Fermion System of Dirac Sphere
-- [JiTCODE](https://github.com/neurophysik/jitcode) - Just-in-Time Compilation for Ordinary Differential Equations
 - [JiTC*DE](https://github.com/neurophysik/jitcode) - Just-in-Time Compilation for (Ordinary/Delay/Stochastic) Differential Equations
 
 ### Julia
