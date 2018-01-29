@@ -18,3 +18,9 @@
 
 ### Scilab
 - [SYMSCI](http://www.kybdr.de/software) - Symbolic Math Toolbox for Scilab (SYMSCI)
+
+### C++
+- [CppCodeGenVar](https://github.com/bjornpiltz/CppCodeGenVar) - A C++ Code Generating Variable Type
+
+### R
+- [symengine.R](https://github.com/Marlin-Na/symengine.R) - R wrappers for symengine
