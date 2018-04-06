@@ -14,7 +14,7 @@
 - [Causal-Fermion-System-of-Dirac-Sphere](https://github.com/BlackTeaAndCoffee/Causal-Fermion-System-of-Dirac-Sphere) - Causal Fermion System of Dirac Sphere
 - [JiTC*DE](https://github.com/neurophysik/jitcode) - Just-in-Time Compilation for (Ordinary/Delay/Stochastic) Differential Equations
 - [giskardpy](https://github.com/SemRoCo/giskardpy) - The core python library of the Giskard framework for constraint- and optimization-based robot motion control.
-- [exatomic](https://github.com/exa-analytics/exatomic) - https://github.com/exa-analytics/exatomic
+- [exatomic](https://github.com/exa-analytics/exatomic) - A unified platform for theoretical and computational chemists
 
 ### Julia
 - [dolang](https://github.com/EconForge/dolang) - Dolo modeling language
@@ -25,6 +25,3 @@
 
 ### C++
 - [CppCodeGenVar](https://github.com/bjornpiltz/CppCodeGenVar) - A C++ Code Generating Variable Type
-
-### R
-- [symengine.R](https://github.com/Marlin-Na/symengine.R) - R wrappers for symengine
