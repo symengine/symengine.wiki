@@ -1,12 +1,12 @@
 ### Language Bindings
-- [symengine.py] (https://github.com/symengine/symengine.py) - Python
-- [SymEngine.jl] (https://github.com/symengine/SymEngine.jl) - Julia
-- [symengine.rb] (https://github.com/symengine/symengine.rb) - Ruby
-- [symengine.R] (https://github.com/symengine/symengine.R) - R
-- [symengine.hs] (https://github.com/symengine/symengine.hs) - Haskell
+- [symengine.py](https://github.com/symengine/symengine.py) - Python
+- [SymEngine.jl](https://github.com/symengine/SymEngine.jl) - Julia
+- [symengine.rb](https://github.com/symengine/symengine.rb) - Ruby
+- [symengine.R](https://github.com/symengine/symengine.R) - R
+- [symengine.hs](https://github.com/symengine/symengine.hs) - Haskell
 - [SYMSCI](http://www.kybdr.de/software) - Scilab
-- [symengine.ml] (https://github.com/symlang/symengine.ml) - OCaml
-- [racket-symengine] (https://github.com/aqui18/racket-symengine) - Racket
+- [symengine.ml](https://github.com/symlang/symengine.ml) - OCaml
+- [racket-symengine](https://github.com/aqui18/racket-symengine) - Racket
 
 ### Python
 - [pycftboot](https://github.com/cbehan/pycftboot) - A free frontend for the conformal bootstrap
