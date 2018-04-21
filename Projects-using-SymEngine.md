@@ -25,6 +25,7 @@
 - [JiTC*DE](https://github.com/neurophysik/jitcode) - Just-in-Time Compilation for (Ordinary/Delay/Stochastic) Differential Equations
 - [giskardpy](https://github.com/SemRoCo/giskardpy) - The core python library of the Giskard framework for constraint- and optimization-based robot motion control.
 - [exatomic](https://github.com/exa-analytics/exatomic) - A unified platform for theoretical and computational chemists
+- [optlang](https://github.com/biosustain/optlang) - sympy based mathematical programming language 
 
 ### Julia
 - [dolang](https://github.com/EconForge/dolang) - Dolo modeling language
