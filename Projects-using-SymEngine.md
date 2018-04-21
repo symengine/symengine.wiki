@@ -1,3 +1,13 @@
+### Language Bindings
+- [symengine.py] (https://github.com/symengine/symengine.py) - Python
+- [SymEngine.jl] (https://github.com/symengine/SymEngine.jl) - Julia
+- [symengine.rb] (https://github.com/symengine/symengine.rb) - Ruby
+- [symengine.R] (https://github.com/symengine/symengine.R) - R
+- [symengine.hs] (https://github.com/symengine/symengine.hs) - Haskell
+- [SYMSCI](http://www.kybdr.de/software) - Scilab
+- [symengine.ml] (https://github.com/symlang/symengine.ml) - OCaml
+- [racket-symengine] (https://github.com/aqui18/racket-symengine) - Racket
+
 ### Python
 - [pycftboot](https://github.com/cbehan/pycftboot) - A free frontend for the conformal bootstrap
 - [supercft](https://github.com/t-olson/supercft) - Superconformal bootstrap in 2<d<4.
@@ -19,9 +29,8 @@
 ### Julia
 - [dolang](https://github.com/EconForge/dolang) - Dolo modeling language
 - [ParameterizedFunctions.jl](https://github.com/JuliaDiffEq/ParameterizedFunctions.jl) - Functions with parameters for differential equations
-
-### Scilab
-- [SYMSCI](http://www.kybdr.de/software) - Symbolic Math Toolbox for Scilab (SYMSCI)
+- [FusionSystems.jl](https://github.com/djsegal/FusionSystems.jl) - 0-D Fusion Systems Code
+- [DiffEqBiological.jl](https://github.com/JuliaDiffEq/DiffEqBiological.jl) - DiffEq related functionality for defining biological models
 
 ### C++
 - [CppCodeGenVar](https://github.com/bjornpiltz/CppCodeGenVar) - A C++ Code Generating Variable Type
