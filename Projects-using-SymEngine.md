@@ -32,6 +32,7 @@
 - [ParameterizedFunctions.jl](https://github.com/JuliaDiffEq/ParameterizedFunctions.jl) - Functions with parameters for differential equations
 - [FusionSystems.jl](https://github.com/djsegal/FusionSystems.jl) - 0-D Fusion Systems Code
 - [DiffEqBiological.jl](https://github.com/JuliaDiffEq/DiffEqBiological.jl) - DiffEq related functionality for defining biological models
+- [Fuzzy.jl](https://github.com/djsegal/Fussy.jl) - A Fusion Systems Code
 
 ### C++
 - [CppCodeGenVar](https://github.com/bjornpiltz/CppCodeGenVar) - A C++ Code Generating Variable Type
