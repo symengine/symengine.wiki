@@ -9,6 +9,10 @@
 
 5. Update symengine.py and SymEngine.jl and make sure existing tests don't break.
 
-6. Change the version in https://github.com/symengine/SymEngineBuilder/blob/v0.3.0-3/build_tarballs.jl#L7 to make sure cross-compiling to different architectures work.(Maybe we should do this in symengine master)
+   * Update symengine_version.txt in symengine.py and make sure tests don't break
+
+   * Change the version in https://github.com/symengine/SymEngineBuilder/blob/v0.3.0-3/build_tarballs.jl#L7 and tag a new version (v0.4.0-0). (This builds Linux/glibc, Linux/musl, OSX, Windows, FreeBSD binaries for x86_64, i686 and also aarch64, ppc64le)
+
+   * Update https://github.com/symengine/SymEngine.jl/blob/master/deps/build.jl
 
 7. If no regressions, tag the release on github and do 3.
