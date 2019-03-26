@@ -5,7 +5,6 @@ Breaking Changes
 
 Bug Fixes
  - Additional comparison clause in `Dummy::compare` - #1304
- - Updated `Appveyor` tests - #1299
  - Add `oo` and `zoo` to the parser - #1261
  - Fix segmentation fault in `LLVMDoubleVisitor` - #1260
  - `NaN` and `inf`s in `JuliaStrPrinter` - #1258
