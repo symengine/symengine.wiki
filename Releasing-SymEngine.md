@@ -1,4 +1,4 @@
-1. Update the AUTHORS page
+1. Update the AUTHORS page: bin/update_authors.sh
 
 2. Change the version in https://github.com/symengine/symengine/blob/v0.3.0/CMakeLists.txt#L6
    (If there's ABI breakage update minor version.)
