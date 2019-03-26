@@ -3,7 +3,7 @@
 2. Change the version in https://github.com/symengine/symengine/blob/v0.3.0/CMakeLists.txt#L6
    (If there's ABI breakage update minor version.)
 
-3. Tag a rc1 release on github and add Release Notes.
+3. Tag a rc1 release on github and add Release Notes. Get the list of authors who contributed using: `bin/release_authors.sh v0.2.0 v0.3.0`
 
 4. Download the source archive from github and upload the archive as a release artifact.
 
