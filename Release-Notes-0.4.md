@@ -27,3 +27,7 @@ New Functionality
  - Functions `column_exchange_dense`, `row_join`, `col_join`, `row_del` and `col_del` in class `DenseMatrix` - #1269
  - New functions `vecbasic_set`, `vecbasic_erase`, `setbasic_erase` in CWrappers - #1264, #1272
  - New functions `number_is_zero`, `number_is_positive`, `number_is_negative`, `number_is_complex` in CWrappers - #1256
+
+And other changes:
+
+* https://github.com/symengine/symengine/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A%3E%3D2017-07-25
