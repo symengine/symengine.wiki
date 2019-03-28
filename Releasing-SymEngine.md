@@ -13,14 +13,14 @@
    git tag v0.4.0
    git push git@github.com:symengine/symengine master --tags
    ```
-   Go to https://github.com/symengine/symengine/releases/tag/v0.4.0, click "Edit tag" and:
+   * Finish the Release Notes at: https://github.com/symengine/symengine/wiki/Release-Notes-0.4
 
-   * Add Release Notes
-
-   * Add the list of authors who contributed to Release Notes:
+   * Add there the list of authors who contributed to this release:
        ```bash
        bin/release_authors.sh v0.3.0 v0.4.0
        ```
+   * Go to https://github.com/symengine/symengine/releases/tag/v0.4.0, click "Edit tag" and copy & paste the Relese Notes from the wiki
+
 
 4. Download the source archive from github and upload the archive as a release artifact.
 
