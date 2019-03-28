@@ -33,3 +33,28 @@ New Functionality
 And many other changes, here is a list of merged PRs not mentioned above:
 
 * https://github.com/symengine/symengine/pulls?utf8=%E2%9C%93&q=is%3Apr+merged%3A2017-07-25..2019-03-28
+
+People who contributed to the release:
+
+Srajan Garg
+Dirk Reusch
+Ranjith Kumar
+Isuru Fernando
+Jean-Paul Pelteret
+Shikhar Jaiswal
+Sumith Kulal
+Ondřej Čertík
+Jialin Ma
+Gerrit Ansmann
+Björn Dahlgren
+Nilay Pochhi
+Eeshan Gupta
+Ziyi Yan
+Andreas Humenberger
+Kieran Kaempen
+Clouds Flowing
+Sylvain Corlay
+Alan Hu
+Rajiv Ranjan Singh
+Francesco Bonazzi
+Simon Stelter
