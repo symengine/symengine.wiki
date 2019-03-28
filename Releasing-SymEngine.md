@@ -6,12 +6,12 @@
 2. Change the version in https://github.com/symengine/symengine/blob/v0.3.0/CMakeLists.txt#L6
    (If there's ABI breakage update minor version.)
 
-3. Tag a rc1 release on github:
+3. Tag a v0.4.0 release on github:
    ```bash
    git checkout master
    git pull origin master
    git tag v0.4.0
-   git push origin master --tags
+   git push git@github.com:symengine/symengine master --tags
    ```
 
    * Add Release Notes
