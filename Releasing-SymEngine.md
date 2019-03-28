@@ -13,6 +13,7 @@
    git tag v0.4.0
    git push git@github.com:symengine/symengine master --tags
    ```
+   Go to https://github.com/symengine/symengine/releases/tag/v0.4.0, click "Edit tag" and:
 
    * Add Release Notes
 
