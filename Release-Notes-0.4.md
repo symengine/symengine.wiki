@@ -28,6 +28,6 @@ New Functionality
  - New functions `vecbasic_set`, `vecbasic_erase`, `setbasic_erase` in CWrappers - #1264, #1272
  - New functions `number_is_zero`, `number_is_positive`, `number_is_negative`, `number_is_complex` in CWrappers - #1256
 
-And other changes:
+And many other changes, here is a list of merged PRs not mentioned above:
 
-* https://github.com/symengine/symengine/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A%3E%3D2017-07-25
+* https://github.com/symengine/symengine/pulls?utf8=%E2%9C%93&q=is%3Apr+merged%3A2017-07-25..2019-03-28
