@@ -1,3 +1,5 @@
+# SymEngine 0.4.0
+
 Breaking Changes
  - `complex_*real_part`, `complex_*imaginary_part` are replaced by methods `complex_base_real_part` and `complex_base_imaginary_part` - #1263
  - `real_mpfr_is_zero`, `complex_mpc_is_zero` is replaced by method `number_is_zero` - #1256
