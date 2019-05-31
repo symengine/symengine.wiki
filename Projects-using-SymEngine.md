@@ -26,6 +26,7 @@
 - [giskardpy](https://github.com/SemRoCo/giskardpy) - The core python library of the Giskard framework for constraint- and optimization-based robot motion control.
 - [exatomic](https://github.com/exa-analytics/exatomic) - A unified platform for theoretical and computational chemists
 - [optlang](https://github.com/biosustain/optlang) - sympy based mathematical programming language 
+- [pycalphad](https://github.com/pycalphad/pycalphad) - CALPHAD tools for designing thermodynamic models, calculating phase diagrams and investigating phase equilibria.
 
 ### Julia
 - [dolang](https://github.com/EconForge/dolang) - Dolo modeling language
