@@ -1,4 +1,6 @@
-# SymEngine 0.5.0
+# SymEngine 0.4.1
+
+This release introduces only new symbols than 0.4.1 and no breaking changes are introduced.
 
 Bug Fixes
  - Fix LLVMDoubleVisitor save->load->save->load bug - #1549
@@ -17,3 +19,10 @@ Enhancements
  - Remove -march=native from default flags - #1569
 
 People who contributed to the release:
+* Björn Dahlgren  
+* Ondřej Čertík  
+* Isuru Fernando  
+* Connor Behan  
+* Jialin Ma  
+* Brandon Bocklund  
+* Marcello Mansueto  
