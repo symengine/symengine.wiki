@@ -37,13 +37,14 @@ There was an attempt in the middle to consolidate all language bindings in a sin
 * Results
 Over the course of this season of docs, I added to every active repository of SymEngine. These are grouped by the repository. As per the best practices; an attempt was made to ensure that the PRs were clean and atomic; which means that multiple commits were squashed to make each feature branch add the minimal logical number of commits at the end.
 ** Language Bindings
-I implemented API binding documentation with ~pkgdown~ and added a CI task with GitHub actions for the same.
+I implemented API binding documentation with packages discussed above and added a CI task with GitHub actions for the same.
 
 | N | Pull Request     | Live Site  | Repository   |
 | 1 | [[https://github.com/symengine/symengine.R/pull/101][#101: R Docs]]     | [[http://symengine.org/symengine.R/][R API]]      | [[https://github.com/symengine/symengine.R][symengine.R]]  |
 | 2 | [[https://github.com/symengine/symengine.py/pull/335][#335: Py Docs]]    | [[https://symengine.org/symengine.py][Python API]] | [[https://github.com/symengine/symengine.py][symengine.py]] |
 | 3 | [[https://github.com/symengine/SymEngine.jl/pull/226][#226: Julia Docs]] | [[https://symengine.org/SymEngine.jl/][Julia API]]  | [[https://github.com/symengine/SymEngine.jl/][symengine.jl]] |
 
+The Python bindings have a build error unrelated to the documentation, which is being worked on.
 ** SymEngine Core
 My main contributions were the addition of interactive tutorials, the addition of a style guide, and testing of aforementioned tutorials.
 
@@ -52,6 +53,7 @@ My main contributions were the addition of interactive tutorials, the addition o
 | 2 | [[https://github.com/symengine/symengine/pull/1727][#1727: Doxygen Style Guide]] | [[https://symengine.org/symengine/md_md_doc_guide.html][Style Guide]] | Vetted over weekly calls     |
 | 3 | [[https://github.com/symengine/symengine/pull/1728][#1728: API Documentation]]   | [[https://symengine.org/symengine/classSymEngine_1_1Add.html][Add Class]]   | Reference implementation     |
 | 4 | [[https://github.com/symengine/symengine/pull/1729][#1729: Notebook Tests]]      | N/A         | Built on symengine.github.io |
+| 5 | [[https://github.com/symengine/symengine/pull/1730][#1730: flint bugfix]]        | N/A         | Fixes part of symengine.py   |
 
 *** Relevant Issues
 - Rekindled discussion on Logos ([[https://github.com/symengine/symengine/issues/635][#635]])
@@ -77,6 +79,16 @@ However, no documentation is ever complete, and though I extended my project int
 One notable aspect of documentation not covered by this project was the best representation of benchmarks. SymEngine is much faster than the competition and the best way to display these results is an ongoing discussion.
 
 With the tooling merged in, Ondřej expressed interest in working through short examples of SymEngine, as would be normally done in Mathematica or other CAS software. Once some of the pretty printer issues are ironed out, this is a direction which must be explored. This requires some guile in that Jupyter does not currently support multiple kernels in one notebook and not being able to plot the results is taxing. However, this is not insurmountable, and images (with the code used to generate them) can be put in the ~myst.md~ files.
+
+More prosaically, the future tasks shall be:
+- Use [[http://symengine.org/symengine/add_8h.html][add.h]], the [[http://symengine.org/symengine/classSymEngine_1_1Add.html][Add class]], ~add.cpp~ (as reference implementations) and the [[http://symengine.org/symengine/md_md_doc_guide.html][Style Guide]] to document the API for each of SymEngine's files
+- Add ~Sphinx~ docstrings to ~symegine.py~
+  - Add vignettes
+- Add inline documentation for ~symegine.R~
+- Add ~symengine.jl~ examples
+- Demonstrate an example of code generation (as a tutorial)
+- Go over the Pull Requests and Tests to develop interactive tutorials for the [[https://symengine.org][tutorial site]]
+- Add performance features and benchmarks to the site
 * Conclusions
 Writing technical documentation requires slaying the many headed beast which is comprised of the code, the generating system, and the test suites. SymEngine will turn ten next year; and I am very glad to have been able to go over much of the code under the fantastic guidance of my project mentors and the rest of the community. In particular, my interactions with Aaron Meurer, Amit Kumar, Isuru Fernando, Nihkil Maan, and Ondřej Čertík were uniformly positive and pertinent to the project.
 
