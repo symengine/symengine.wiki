@@ -1,3 +1,5 @@
+#+TITLE: GSoD 2020 Report Rohit Goswami: SymEngine Documentation and Standardization
+
 This page summarizes the work carried out during the second cycle of the Google Season of Docs program for the [[https://developers.google.com/season-of-docs/docs/2020/participants/project-sympy-rohitgoswami?hl=en][SymEngine documentation project]].
 
 * About Me
@@ -25,7 +27,9 @@ Our first rounds of discussion centered around getting the langugage binding doc
 ** Consolidation
 Having generated the API bindings, we began to focus on the experience of a new user. SymEngine can be a daunting project. We opted to create a new homepage exclusively for tutorials, geared at novices. This also makes it easier for people who want to contribute new tutorials as it describes a dedicated workflow for the same. Making this site was also a natural point in time to go over the existing documentation, editing and fixing dead links where appropriate.
 ** Guidelines
-With all the web presences live and running, we turned to the issue of establishing standards for the main C++ repository, and this resulted in the Doxygen style guide andd
+With all the web presences live and running, we turned to the issue of establishing standards for the main C++ repository, and this resulted in the Doxygen style guide and tutorial workflows.
+- Each tutorial is built and tested by the CI
+- Tutorials must be reviewed every X days (with [[https://pypi.org/project/sphinx-dust/][sphinx-dust]])
 ** Continuous Integration
 During the course of my involvement, the dominant CI was changed from Travis to GitHub Actions. The API documentation workflows I set up were among the first of these Github Actions.
 ** False Starts and Dead Ends
@@ -73,4 +77,6 @@ One notable aspect of documentation not covered by this project was the best rep
 
 With the tooling merged in, Ondřej expressed interest in working through short examples of SymEngine, as would be normally done in Mathematica or other CAS software. Once some of the pretty printer issues are ironed out, this is a direction which must be explored. This requires some guile in that Jupyter does not currently support multiple kernels in one notebook and not being able to plot the results is taxing. However, this is not insurmountable, and images (with the code used to generate them) can be put in the ~myst.md~ files.
 * Conclusions
-Writing technical documentation requires slaying the many headed beast which is comprised of the code, the generating system, and the test suites. SymEngine will turn ten next year; and I am very glad to have been able to go over much of the code under the fantastic guidance of my project mentors and the rest of the community. In particular, my interactions with Aaron Meurer, Amit Kumar, Isuru Fernando, Nihkil Maan, and Ondřej Čertík were uniformly positive and pertinent to the project. Many of the problems relating to documentation for a program like SymEngine are far from being solved and the exploration of these were fodder for [[https://rgoswami.me/search/?q=symengine][many blog posts of mine]]. I can only hope that the best practices we applied to the documentation will be of use to both future contributors and users. This was my largest documentation project, both in terms of code-base age and in terms of the number of languages used. The weekly meetings gave me a great sense of belonging and I am glad to be able to be part of the foundational development of the SymEngine documentation. I look forward to continuing as an active contributor to and user of SymEngine.
+Writing technical documentation requires slaying the many headed beast which is comprised of the code, the generating system, and the test suites. SymEngine will turn ten next year; and I am very glad to have been able to go over much of the code under the fantastic guidance of my project mentors and the rest of the community. In particular, my interactions with Aaron Meurer, Amit Kumar, Isuru Fernando, Nihkil Maan, and Ondřej Čertík were uniformly positive and pertinent to the project.
+
+Many of the problems relating to documentation for a program like SymEngine are far from being solved and the exploration of these were fodder for [[https://rgoswami.me/search/?q=symengine][many blog posts of mine]]. I can only hope that the best practices we applied to the documentation will be of use to both future contributors and users. This was my largest documentation project, both in terms of code-base age and in terms of the number of languages used. The weekly meetings gave me a great sense of belonging and I am glad to be able to be part of the foundational development of the SymEngine documentation. I look forward to continuing as an active contributor to and user of SymEngine.
