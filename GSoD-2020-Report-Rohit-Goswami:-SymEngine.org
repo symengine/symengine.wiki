@@ -1,4 +1,4 @@
-#+TITLE: GSoD 2020 Report Rohit Goswami: SymEngine Documentation and Standardization
+#+TITLE: GSoD 2020 Report Rohit Goswami: SymEngine
 
 This page summarizes the work carried out during the second cycle of the Google Season of Docs program for the [[https://developers.google.com/season-of-docs/docs/2020/participants/project-sympy-rohitgoswami?hl=en][SymEngine documentation project]].
 
