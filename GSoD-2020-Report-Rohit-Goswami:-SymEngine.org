@@ -59,6 +59,7 @@ My main contributions were the addition of interactive tutorials, the addition o
 ** SymEngine Homepage and Tutorials
 - The [[https://github.com/symengine/symengine.github.io][entire repository was created]] for the Google Season of docs
   - This meant that not all parts of the changes were reviewed formally in PRs, some were simply changed on the fly (with ~git push~) during our weekly meetings
+  - [[https://github.com/symengine/symengine.github.io/graphs/contributors][I am currently the sole contributor]]
   - Nevertheless, [[https://github.com/symengine/symengine.github.io/pulls?q=is%3Apr+author%3AHaoZeke][8 PRs can be viewed]]
 *** Documents generated
 The [[https://symengine.org/][homepage]], and every other page on the site with the following exceptions:
