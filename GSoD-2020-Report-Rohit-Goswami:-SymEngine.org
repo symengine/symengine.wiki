@@ -66,7 +66,7 @@ My main contributions were the addition of interactive tutorials, the addition o
 *** Documents generated
 The [[https://symengine.org/][homepage]], and every other page on the site with the following exceptions:
 - The [[https://symengine.org/design/design.html][design philosophy guide]] was migrated and [[https://github.com/symengine/symengine.github.io/pull/19][edited in a PR]]
-  - A FAQ page was added as well
+  - A [[https://github.com/symengine/symengine.github.io/pull/19][FAQ page]] was added as well
 - The [[https://symengine.org/design/style_guide.html][C++ style guide]] was migrated
 Taken together the site now has a reasonable introduction to part of SymEngine and also has clear steps on how to follow along with the tutorials.
 ** Addenum: Doxygen Theme
