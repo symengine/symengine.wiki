@@ -82,6 +82,7 @@ With the tooling merged in, Ondřej expressed interest in working through short 
 
 More prosaically, the future tasks shall be:
 - Use [[http://symengine.org/symengine/add_8h.html][add.h]], the [[http://symengine.org/symengine/classSymEngine_1_1Add.html][Add class]], ~add.cpp~ (as reference implementations) and the [[http://symengine.org/symengine/md_md_doc_guide.html][Style Guide]] to document the API for each of SymEngine's files
+- Add interactive tutorials (like the one for [[https://github.com/symengine/symengine/pull/1733][Matrices]])
 - Add ~Sphinx~ docstrings to ~symegine.py~
   - Add vignettes
 - Add inline documentation for ~symegine.R~
