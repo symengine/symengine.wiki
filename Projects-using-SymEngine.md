@@ -38,3 +38,4 @@
 ### C++
 - [CppCodeGenVar](https://github.com/bjornpiltz/CppCodeGenVar) - A C++ Code Generating Variable Type
 - [deal.ii](https://github.com/dealii/dealii) - deal.II finite element library
+- [DHCalc](https://github.com/vdovetzi/DHCalc) - Denavit-Hartenberg Calculator
